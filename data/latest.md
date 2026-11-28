@@ -1,4 +1,4 @@
-# AI Fail Watch – 2026-11-27
+# AI Fail Watch – 2026-11-28
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -12,10 +12,10 @@ What if you could ask your AI assistant how any app works and get a real answer,
 ---
 
 ## 2. New York bans AI toys, including those using internet to talk to children
-**Source:** Technology | The Guardian
+**Source:** AI (artificial intelligence) | The Guardian
 **Category:** Privacy
 **Language:** EN
-**Score:** 34
+**Score:** 38
 **Link:** https://www.theguardian.com/us-news/2026/nov/25/new-york-bans-ai-toys
 
 The state attorney general says she would ‘not hesitate to enforce’ the five-year ban signed by Governor Kathy Hochul The New York governor, Kathy Hochul , signed legislation on Wednesday that places a five-year ban on the manufacture and sale of toys powered by AI chatbots, including talking stuffed animals, dolls and robots that use the internet to hold conversations with children. The recently re-elected governor, who has also placed a one-year moratorium AI datacenter construction in the state , said that parents shopping for children’s toys “should not have to worry that dangerous chatbots disguised as toys could expose their children to inappropriate conversations, manipulate their feelings or put their privacy at risk”. Continue reading...
@@ -23,10 +23,10 @@ The state attorney general says she would ‘not hesitate to enforce’ the five
 ---
 
 ## 3. Dozens of court cases in England and Wales affected by undisclosed AI use in 2026
-**Source:** Technology | The Guardian
+**Source:** AI (artificial intelligence) | The Guardian
 **Category:** Hallucination
 **Language:** EN
-**Score:** 26
+**Score:** 30
 **Link:** https://www.theguardian.com/technology/2026/nov/26/dozens-of-court-cases-in-england-and-wales-affected-by-undisclosed-ai-use-in-2026
 
 Exclusive: Investigation finds at least 25 cases affected by AI-generated witness statements, fictitious case law and nonexistent statutes Undisclosed AI use has affected more than two dozen court cases this year, prompting judges to complain about AI-generated witness statements, fictitious case law and nonexistent statutes, an investigation has revealed. Proceedings where judges have been forced to deal with lawyers, police officers and claimants misusing the technology in 2026 include a high court dispute between tax lawyers marred by what the judge called “unacceptable” use of “generative AI hallucinations” and references to nonexistent cases. Continue reading...
@@ -44,18 +44,29 @@ As tech, travel and banking failures sweep the US, analysts and cyber-security d
 
 ---
 
-## 5. Aidan didn’t expect a spoken-word component in his thesis - but universities hope it will help tackle AI
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** Research integrity
+## 5. AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe
+**Source:** Technology | The Guardian
+**Category:** Security
 **Language:** EN
 **Score:** 17
-**Link:** https://www.theguardian.com/australia-news/2026/nov/25/australian-universities-tackle-ai-plagiarism-oral-assessment-honours-masters-phd
+**Link:** https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos
 
-Honours students are increasingly being asked to sit oral assessments – but at the University of Sydney it’s become a requirement for all Get our breaking news email , free app or daily news podcast When Aidan Elwig Pollock signed up for an honours program at the University of Sydney, he did not expect his 20,000-word thesis to be accompanied by a spoken component. But, as AI increasingly makes written research an unreliable form of assessment, the university has demanded all students taking the one-year program defend their arguments in conversation with professors. Continue reading...
+Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies AI companies are sitting on “bombshell” revelations that could disrupt a cornerstone of security for banks and governments in as soon as a few months, leading experts believe. Scott Aaronson, a pre-eminent theoretical computer scientist, told the Guardian there were “well-attested rumours” that powerful artificial intelligence models had broken ground on decades-old maths problems related to how the world encodes secret information. Continue reading...
 
 ---
 
-## 6. Humans Have Rights. Machines Do Not.
+## 6. OpenAI countersues Apple for allegedly stealing trade secrets
+**Source:** Technology | The Guardian
+**Category:** Legal
+**Language:** EN
+**Score:** 17
+**Link:** https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets
+
+Lawsuit also alleging pressure on hardware suppliers comes after Apple sued OpenAI for allegedly poaching employees OpenAI sued Apple on Friday, accusing the company of ⁠stealing its trade secrets ​and discouraging hardware suppliers from working on future OpenAI devices. The suit, filed in northern California federal court, comes after Apple sued OpenAI for allegedly poaching its employees to gain access to its technology. Continue reading...
+
+---
+
+## 7. Humans Have Rights. Machines Do Not.
 **Source:** Schneier on Security
 **Category:** Security
 **Language:** EN
@@ -66,7 +77,7 @@ This essay originally appeared in Tech Policy Press . Last year, Character.AI as
 
 ---
 
-## 7. Tracking Incidents of Hacking Using AI Tools
+## 8. Tracking Incidents of Hacking Using AI Tools
 **Source:** Schneier on Security
 **Category:** Security
 **Language:** EN
@@ -77,7 +88,7 @@ Daniel Meissler is tracking incidents of AI-enhanced hacking, and the offensive 
 
 ---
 
-## 8. Amazon says hackers' AI agents found and exploited 0-day with little human input
+## 9. Amazon says hackers' AI agents found and exploited 0-day with little human input
 **Source:** Biz & IT - Ars Technica
 **Category:** Security
 **Language:** EN
@@ -88,24 +99,13 @@ The Cairn AI framework is proving to be a boon for defenders and attackers.
 
 ---
 
-## 9. Pizza history: AI agent’s cardless purchase is a first for UK
-**Source:** Technology | The Guardian
+## 10. Could AI break encryption? What mathematical breakthroughs mean for cybersecurity
+**Source:** AI (artificial intelligence) | The Guardian
 **Category:** Security
 **Language:** EN
 **Score:** 14
-**Link:** https://www.theguardian.com/business/2026/nov/27/ai-agent-cardless-transaction-pizza-papa-john-uk-fca-truelayer
+**Link:** https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity
 
-Papa John’s order was made without sharing bank security details – tech that could revolutionise shopping Retailers enter the unknown with AI shopping assistants on Black Friday An order of Papa John’s margherita pizzas has become the first purchase in the UK to be made using an AI agent using cardless payment technology. The order of nine mini pizzas was made as part of the Financial Conduct Authority’s (FCA) regulated sandbox trials to test the technology, using Lloyds Bank and payment specialist TrueLayer. Continue reading...
-
----
-
-## 10. Natural England objected to a datacentre. Weeks later ministers threatened to abolish the agency
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** General
-**Language:** EN
-**Score:** 14
-**Link:** https://www.theguardian.com/environment/2026/nov/27/natural-england-objected-datacentre-ministers-abolish-bristol
-
-Body urged Bristol city council to reject plan because of risk to nearby protected wildlife and habitats Natural England objected to the building of a large AI datacentre near Bristol weeks before the government threatened to abolish the independent environmental adviser. The nature adviser made a significant intervention to urge Bristol city council not to grant planning permission for a 40MW datacentre at Avonmouth, because of the threat to protected wildlife and habitats at one of the UK’s most important sites for migratory birds, which is within 600 metres of the site. Continue reading...
+Experts suggest AI companies may be sitting on ‘bombshell’ that could have severe consequences for secret information Leading experts and the governor of the Bank of England have suggested that top AI companies might have something under their hat – a “bombshell” revelation about encryption. Depending on what it is, it could have major consequences for the world’s secret information, and the banks and governments that hold and transmit it. This is because of recent, startling mathematical advances made by AI models, which are still being understood. Continue reading...
 
 ---
