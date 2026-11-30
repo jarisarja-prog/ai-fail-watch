@@ -1,4 +1,4 @@
-# AI Fail Watch – 2026-11-29
+# AI Fail Watch – 2026-11-30
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -11,7 +11,40 @@ What if you could ask your AI assistant how any app works and get a real answer,
 
 ---
 
-## 2. Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions
+## 2. Anthropic to announce it has cracked advanced data protection encryption
+**Source:** Technology | The Guardian
+**Category:** Security
+**Language:** EN
+**Score:** 31
+**Link:** https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers
+
+AI fears grow as maker of Claude chatbot also delays next model to reduce safety threat What is Anthropic’s encryption breakthrough and how will it affect data security? Anthropic will announce it has discovered a way to break a powerful form of encryption designed to be secure against future quantum computers, the Guardian understands. The revelation came as the $1.3tn (£1tn) company behind the Claude AI chatbot revealed it was delaying development of its next model by at least six weeks in order to reduce the safety threat, as concerns mount over the risk posed by the escalating pace of AI breakthroughs. Continue reading...
+
+---
+
+## 3. Burnham calls for global action on AI to avoid ‘significant harm’
+**Source:** Technology | The Guardian
+**Category:** Security
+**Language:** EN
+**Score:** 27
+**Link:** https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm
+
+PM says UK’s G20 presidency should be ‘a line in the sand’, as Anthropic delays its next model for security checks UK politics live – latest updates AI is reaching a tipping point where it could soon create “significant harm”, the prime minister has warned, after his own advisers predicted the technology is set to outstrip human control. It also emerged on Monday that a cyber-attack which brought down parts of the UK welfare system was AI-enabled. Signalling a new urgency from Downing Street to tackle risks from fast-advancing AI, Andy Burnham said it was time to “draw a line in the sand” and called for global action to make clear “humans have to remain in control of this technology”. Continue reading...
+
+---
+
+## 4. What is Anthropic’s encryption breakthrough and how will it affect data security?
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** Security
+**Language:** EN
+**Score:** 21
+**Link:** https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer
+
+Claude maker appears to have developed algorithm that can break a widely used standard for post-quantum cryptography Anthropic to announce it has cracked advanced data protection encryption For days, rumours have circulated that leading AI companies were sitting on a “bombshell” revelation about encryption, the process that keeps sensitive electronic information safe from prying eyes. Now, new details have emerged around a startling breakthrough in mathematics, and thus cryptography, by the company Anthropic. Continue reading...
+
+---
+
+## 5. Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions
 **Source:** Technology | The Guardian
 **Category:** Research integrity
 **Language:** EN
@@ -22,7 +55,18 @@ After feeling overwhelmed by AI’s power, leading professors say value in maths
 
 ---
 
-## 3. How freaked out should we be? After mass outages, experts tell us how close we are to ‘doomsday’
+## 6. Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** Legal
+**Language:** EN
+**Score:** 18
+**Link:** https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes
+
+Actors sign open letter seeking ‘personality rights’ to protect an individual’s voice and likeness Cate Blanchett, Kate Winslet and Ian McKellen are among actors urging the government to bring in “personality rights” to stop unauthorised AI deepfakes. Equity, the performers’ trade union, is seeking a form of copyright for an individual’s voice, mannerisms, movements and physical appearance. Continue reading...
+
+---
+
+## 7. How freaked out should we be? After mass outages, experts tell us how close we are to ‘doomsday’
 **Source:** Technology | The Guardian
 **Category:** Security
 **Language:** EN
@@ -33,7 +77,18 @@ As tech, travel and banking failures sweep the US, analysts and cyber-security d
 
 ---
 
-## 4. AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe
+## 8. Burnham must change AI strategy to protect British people and jobs, says Kendall
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** General
+**Language:** EN
+**Score:** 17
+**Link:** https://www.theguardian.com/politics/2026/nov/30/burnham-must-prioritise-ai-protect-british-people-jobs-liz-kendall
+
+Exclusive: Labour ex-technology secretary says government needs to invest more in UK start-ups and have AI minister in every department Andy Burnham’s government “risks falling behind” on AI with major consequences for jobs and safety, the former technology secretary Liz Kendall has said. Kendall, who led the Department for Science, Innovation and Technology, which was abolished when Burnham replaced Keir Starmer, said the government needed an AI minister in every department and criticised what she described as the underinvestment in UK AI start-ups, compared with the billions handed to industries such as shipbuilding. Continue reading...
+
+---
+
+## 9. AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe
 **Source:** Technology | The Guardian
 **Category:** Security
 **Language:** EN
@@ -44,7 +99,7 @@ Exclusive: AI may have cracked decades-old maths problems that underpin encrypti
 
 ---
 
-## 5. Humans Have Rights. Machines Do Not.
+## 10. Humans Have Rights. Machines Do Not.
 **Source:** Schneier on Security
 **Category:** Security
 **Language:** EN
@@ -52,60 +107,5 @@ Exclusive: AI may have cracked decades-old maths problems that underpin encrypti
 **Link:** https://www.schneier.com/blog/archives/2026/11/humans-have-rights-machines-do-not.html
 
 This essay originally appeared in Tech Policy Press . Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company made two arguments. One, that the chatbot’s words were speech that its users had a First Amendment right to receive. And two, that Character.AI was a service rather than a product—so product-liability law could not touch it. In May 2025, Judge Anne Conway accepted neither...
-
----
-
-## 6. Tracking Incidents of Hacking Using AI Tools
-**Source:** Schneier on Security
-**Category:** Security
-**Language:** EN
-**Score:** 15
-**Link:** https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html
-
-Daniel Meissler is tracking incidents of AI-enhanced hacking, and the offensive harnesses the hackers are using.
-
----
-
-## 7. Amazon says hackers' AI agents found and exploited 0-day with little human input
-**Source:** Biz & IT - Ars Technica
-**Category:** Security
-**Language:** EN
-**Score:** 14
-**Link:** https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
-
-The Cairn AI framework is proving to be a boon for defenders and attackers.
-
----
-
-## 8. Could AI break encryption? What mathematical breakthroughs mean for cybersecurity
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** Security
-**Language:** EN
-**Score:** 14
-**Link:** https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity
-
-Experts suggest AI companies may be sitting on ‘bombshell’ that could have severe consequences for secret information Leading experts and the governor of the Bank of England have suggested that top AI companies might have something under their hat – a “bombshell” revelation about encryption. Depending on what it is, it could have major consequences for the world’s secret information, and the banks and governments that hold and transmit it. This is because of recent, startling mathematical advances made by AI models, which are still being understood. Continue reading...
-
----
-
-## 9. Pizza history: AI agent’s cardless purchase is a first for UK
-**Source:** Technology | The Guardian
-**Category:** Security
-**Language:** EN
-**Score:** 14
-**Link:** https://www.theguardian.com/business/2026/nov/27/ai-agent-cardless-transaction-pizza-papa-john-uk-fca-truelayer
-
-Papa John’s order was made without sharing bank security details – tech that could revolutionise shopping Retailers enter the unknown with AI shopping assistants on Black Friday An order of Papa John’s margherita pizzas has become the first purchase in the UK to be made using an AI agent using cardless payment technology. The order of nine mini pizzas was made as part of the Financial Conduct Authority’s (FCA) regulated sandbox trials to test the technology, using Lloyds Bank and payment specialist TrueLayer. Continue reading...
-
----
-
-## 10. Natural England objected to a datacentre. Weeks later ministers threatened to abolish the agency
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** General
-**Language:** EN
-**Score:** 14
-**Link:** https://www.theguardian.com/environment/2026/nov/27/natural-england-objected-datacentre-ministers-abolish-bristol
-
-Body urged Bristol city council to reject plan because of risk to nearby protected wildlife and habitats Natural England objected to the building of a large AI datacentre near Bristol weeks before the government threatened to abolish the independent environmental adviser. The nature adviser made a significant intervention to urge Bristol city council not to grant planning permission for a 40MW datacentre at Avonmouth, because of the threat to protected wildlife and habitats at one of the UK’s most important sites for migratory birds, which is within 600 metres of the site. Continue reading...
 
 ---
