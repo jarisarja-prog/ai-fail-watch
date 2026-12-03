@@ -1,4 +1,4 @@
-# AI Fail Watch – 2026-12-02
+# AI Fail Watch – 2026-12-03
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -11,69 +11,69 @@ What if you could ask your AI assistant how any app works and get a real answer,
 
 ---
 
-## 2. Anthropic says it has cracked form of advanced data protection encryption
-**Source:** Technology | The Guardian
-**Category:** Security
+## 2. ‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** Legal
 **Language:** EN
-**Score:** 31
-**Link:** https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers
+**Score:** 25
+**Link:** https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption
 
-AI fears grow as maker of Claude chatbot also delays next model to reduce safety threat What is Anthropic’s encryption breakthrough and how will it affect data security? Anthropic has said it has discovered a way to break a powerful form of encryption designed to be secure against future quantum computers. The revelation came as the $1.3tn (£1tn) company behind the Claude AI chatbot revealed it was delaying development of its next model by at least six weeks in order to reduce the safety threat, as concerns mount over the risk posed by the escalating pace of AI breakthroughs. Continue reading...
+Tech firms issue statement calling for adoption of post-quantum cryptography amid AI threat, after threat warning from US agency A coalition of major US tech companies including Anthropic, Microsoft and OpenAI have urged organisations to implement advanced encryption across their systems “as soon as possible”, with one leading cybersecurity figure warning “do not ignore this”. The statement follows a warning from the US National Security Agency that unspecified discoveries by leading AI companies pose “a significant threat to cryptographic systems protecting sensitive information”. Continue reading...
 
 ---
 
-## 3. Burnham calls for global action on AI to avoid ‘significant harm’
-**Source:** Technology | The Guardian
-**Category:** Security
-**Language:** EN
-**Score:** 27
-**Link:** https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm
-
-PM says UK’s G20 presidency should be ‘a line in the sand’, as Anthropic delays its next model for security checks AI is reaching a tipping point where it could soon create “significant harm”, the prime minister has warned, after his own advisers predicted the technology was about to outstrip human control. Andy Burnham’s comments came as it emerged a cyber-attack that brought down parts of the UK welfare system had been AI-enabled. Signalling a new urgency from Downing Street to tackle risks from fast-advancing AI, Burnham said it was time to “draw a line in the sand” and called for global action to make clear “humans have to remain in control of this technology”. Continue reading...
-
----
-
-## 4. US parents sue Google to ‘eliminate’ Gemini AI technology from schools
+## 3. US parents sue Google to ‘eliminate’ Gemini AI technology from schools
 **Source:** Technology | The Guardian
 **Category:** Legal
 **Language:** EN
 **Score:** 25
 **Link:** https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools
 
-Federal, class-action suit from parents across eight states seeks no financial damages and calls for an investigation Google is facing a growing backlash over its push to embed artificial intelligence tools into schools, including a class-action lawsuit from parents of school-aged children and lawmakers calling for an investigation of the company. Parents from eight states filed a lawsuit Tuesday in federal court in Marshall, Texas, seeking no financial damages but an order to “eliminate” Google’s Gemini AI technology from its education products. Continue reading...
+Federal, class-action suit from parents across eight states seeks no financial damages and calls for an investigation Google is facing a growing backlash over its push to embed artificial intelligence tools into schools, including a class-action lawsuit from parents of school-aged children and lawmakers calling for an investigation of the company. Parents from eight states filed a lawsuit on Tuesday in federal court in Marshall, Texas, seeking no financial damages but an order to “eliminate” Google’s Gemini AI technology from its education products. Continue reading...
 
 ---
 
-## 5. What is Anthropic’s encryption breakthrough and how will it affect data security?
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** Security
+## 4. Anthropic announced its AI had cracked encryption. Here’s why not to panic
+**Source:** Technology | The Guardian
+**Category:** Legal
 **Language:** EN
 **Score:** 21
-**Link:** https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer
+**Link:** https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai
 
-Claude maker appears to have developed algorithm that can break a widely used standard for post-quantum cryptography Anthropic says it has cracked form of advanced data protection encryption For days, rumours have circulated that leading AI companies were sitting on a “bombshell” revelation about encryption, the process that keeps sensitive electronic information safe from prying eyes. Now, new details have emerged around a startling breakthrough in mathematics, and thus cryptography, by the company Anthropic. Continue reading...
-
----
-
-## 6. ‘Why are people’s bowels in an uproar?’ David Fincher defends using AI in The Further Mis-Adventures of Cliff Booth
-**Source:** Technology | The Guardian
-**Category:** General
-**Language:** EN
-**Score:** 20
-**Link:** https://www.theguardian.com/film/2026/dec/01/david-fincher-ai-further-mis-adventures-of-cliff-booth
-
-Director insists that using artificial intelligence to adjust the appearance of Brad Pitt’s wig isn’t ‘hurting cinema’ and film-makers must embrace the new tech David Fincher has defended his use of generative AI in his new film, The Further Mis-Adventures of Cliff Booth, a follow-up to Quentin Tarantino’s Once Upon a Time in Hollywood, saying he “just [doesn’t] understand why people’s bowels are in an uproar”. In an interview with the Telegraph , Fincher said that he isn’t “hurting cinema” by using AI in his film-making: “I feel that cinema has to embrace technologies that support the audacity of the ideas that should be underpinning it. Technologies that enable you to do new things faster and easier allow you to take more risks in future.” Continue reading...
+One of the company’s artificial intelligence models broke the process that protects sensitive online data Anthropic announced this week that one of the company’s artificial intelligence models had cracked an advanced form of encryption , the process that protects sensitive online data and provides the foundation for a secure internet. The AI firm stated on Monday that it would delay the release of its latest model by at least six weeks to address safety issues. The cryptography breakthrough has contributed to growing public fears that a foundational pillar of modern digital life is cracking, in part fueled by rumors among computer scientists. Over recent months, a series of high-profile cyber-attacks and digital service outages – the causes of which have varied and only sometimes related to AI – have added to a sense that the world is entering a chaotic era for cybersecurity and the safety of personal data. Continue reading...
 
 ---
 
-## 7. Canada warns some public websites may go offline after detecting AI enabled cyber attack
+## 5. Did Anthropic just break encryption? - video
 **Source:** AI (artificial intelligence) | The Guardian
 **Category:** Security
 **Language:** EN
 **Score:** 19
-**Link:** https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack
+**Link:** https://www.theguardian.com/science/video/2026/dec/02/did-anthropic-just-break-encryption-video
 
-Intrusion into the country’s digital networks was found over the past several weeks and comes amid a surge in AI-driven hacking disclosures The Canadian government has said it has detected unauthorised activity in its digital networks, apparently involving AI tools, and warned that some public websites and services may temporarily go offline. The Office of the Chief Information Officer said the activity was detected over the past several weeks, adding that any shutdowns would be precautionary while security patches are installed, it said. Continue reading...
+For days, rumours circulated that leading AI companies were sitting on a ‘bombshell’ revelation about encryption, the process that keeps sensitive electronic information safe from prying eyes. On Monday, details finally emerged around a startling breakthrough in mathematics, and thus cryptography, by the company Anthropic . To find out what the breakthrough is and what it could mean for cybersecurity in practice, Ian Sample speaks to Chris Peikert, professor of computer science and engineering at the University of Michigan Continue reading...
+
+---
+
+## 6. Did Anthropic just break encryption? – podcast
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** Security
+**Language:** EN
+**Score:** 19
+**Link:** https://www.theguardian.com/science/audio/2026/dec/02/did-anthropic-just-break-encryption-podcast
+
+For days, rumours circulated that leading AI companies were sitting on a ‘bombshell’ revelation about encryption, the process that keeps sensitive electronic information safe from prying eyes. On Monday, details finally emerged around a startling breakthrough in mathematics, and thus cryptography, by the company Anthropic . To find out what the breakthrough is and what it could mean for cybersecurity in practice, Ian Sample speaks to Chris Peikert, professor of computer science and engineering at the University of Michigan Clip: GB News What is Anthropic’s encryption breakthrough and how will it affect data security? Continue reading...
+
+---
+
+## 7. ‘A line in the sand’: how Andy Burnham woke up to AI risks
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** General
+**Language:** EN
+**Score:** 19
+**Link:** https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards
+
+Cyber-attack on government department compels PM to try to position UK as a global dealmaker on AI controls Andy Burnham looked spooked on Monday as he told MPs the moment had come to “draw a line in the sand” over AI risks. The AI-enabled hack that brought down the Department for Work and Pensions’ IT systems over the weekend seemed to have rattled the British prime ministerand he was talking with urgency about preventing “potentially significant consequences for harm”. Continue reading...
 
 ---
 
@@ -99,13 +99,13 @@ As tech, travel and banking failures sweep the US, analysts and cyber-security d
 
 ---
 
-## 10. Burnham must change AI strategy to protect British people and jobs, says Kendall
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** General
+## 10. Humans Have Rights. Machines Do Not.
+**Source:** Schneier on Security
+**Category:** Security
 **Language:** EN
 **Score:** 17
-**Link:** https://www.theguardian.com/politics/2026/nov/30/burnham-must-prioritise-ai-protect-british-people-jobs-liz-kendall
+**Link:** https://www.schneier.com/blog/archives/2026/11/humans-have-rights-machines-do-not.html
 
-Exclusive: Labour ex-technology secretary says government needs to invest more in UK start-ups and have AI minister in every department Andy Burnham’s government “risks falling behind” on AI with major consequences for jobs and safety, the former technology secretary Liz Kendall has said. Kendall, who led the Department for Science, Innovation and Technology, which was abolished when Burnham replaced Keir Starmer, said the government needed an AI minister in every department and criticised what she described as the underinvestment in UK AI start-ups, compared with the billions handed to industries such as shipbuilding. Continue reading...
+This essay originally appeared in Tech Policy Press . Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company made two arguments. One, that the chatbot’s words were speech that its users had a First Amendment right to receive. And two, that Character.AI was a service rather than a product—so product-liability law could not touch it. In May 2025, Judge Anne Conway accepted neither...
 
 ---
