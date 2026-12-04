@@ -1,4 +1,4 @@
-# AI Fail Watch – 2026-12-03
+# AI Fail Watch – 2026-12-04
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -11,80 +11,80 @@ What if you could ask your AI assistant how any app works and get a real answer,
 
 ---
 
-## 2. ‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption
+## 2. Has AI cracked encryption? - The Latest
 **Source:** AI (artificial intelligence) | The Guardian
 **Category:** Legal
 **Language:** EN
-**Score:** 25
-**Link:** https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption
+**Score:** 28
+**Link:** https://www.theguardian.com/news/video/2026/dec/03/has-ai-cracked-encryption-the-latest
 
-Tech firms issue statement calling for adoption of post-quantum cryptography amid AI threat, after threat warning from US agency A coalition of major US tech companies including Anthropic, Microsoft and OpenAI have urged organisations to implement advanced encryption across their systems “as soon as possible”, with one leading cybersecurity figure warning “do not ignore this”. The statement follows a warning from the US National Security Agency that unspecified discoveries by leading AI companies pose “a significant threat to cryptographic systems protecting sensitive information”. Continue reading...
+Tech companies and governments are warning that AI breakthroughs could pose a serious threat to the encryption systems that protect sensitive information such as passwords, bank accounts and national intelligence. OpenAI, Anthropic and Google are among a coalition of major tech companies urging organisations to upgrade to more advanced encryption as soon as possible. It comes after the US National Security Agency issued an alert about the danger recent discoveries made by AI companies could pose to encryption. So is our data safe and will it stay that way? Michael Safi asks global technology reporter Aisha Down Continue reading...
 
 ---
 
-## 3. US parents sue Google to ‘eliminate’ Gemini AI technology from schools
-**Source:** Technology | The Guardian
+## 3. ‘No longer a drill’: has AI cracked encryption? – The Latest
+**Source:** AI (artificial intelligence) | The Guardian
 **Category:** Legal
 **Language:** EN
-**Score:** 25
-**Link:** https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools
+**Score:** 28
+**Link:** https://www.theguardian.com/news/audio/2026/dec/03/no-longer-a-drill-has-ai-cracked-encryption-the-latest
 
-Federal, class-action suit from parents across eight states seeks no financial damages and calls for an investigation Google is facing a growing backlash over its push to embed artificial intelligence tools into schools, including a class-action lawsuit from parents of school-aged children and lawmakers calling for an investigation of the company. Parents from eight states filed a lawsuit on Tuesday in federal court in Marshall, Texas, seeking no financial damages but an order to “eliminate” Google’s Gemini AI technology from its education products. Continue reading...
+Tech companies and governments are warning that AI breakthroughs could pose a serious threat to the encryption systems that protect sensitive information such as passwords, bank accounts and national intelligence. OpenAI, Anthropic and Google are among a coalition of major tech companies urging organisations to upgrade to more advanced encryption as soon as possible. It comes after the US National Security Agency issued an alert about the danger recent discoveries made by AI companies could pose to encryption. So is our data safe and will it stay that way? Michael Safi asks global technology reporter Aisha Down – watch on YouTube Continue reading...
 
 ---
 
-## 4. Anthropic announced its AI had cracked encryption. Here’s why not to panic
+## 4. Australia’s planned AI copyright shake-up in doubt as Coalition declares it’s ‘not convinced’
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** Legal
+**Language:** EN
+**Score:** 28
+**Link:** https://www.theguardian.com/australia-news/2026/dec/04/ai-copyright-law-datacentres-australia-coalition
+
+Labor government expected to release draft laws covering datacentres, copyright, privacy and security in 2027 Get our daily political email , free app or daily news podcast The Coalition has declared big AI “hasn’t made a convincing case” to change Australian copyright law, with resistance firming to Labor’s looming legislation threatening to shatter hopes of bipartisan cooperation. Guardian Australia understands the draft laws – covering datacentres, copyright, and privacy and safety issues – will not be released this year, as Anthony Albanese had pledged in September. Continue reading...
+
+---
+
+## 5. ‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption
 **Source:** Technology | The Guardian
 **Category:** Legal
 **Language:** EN
 **Score:** 21
-**Link:** https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai
+**Link:** https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption
 
-One of the company’s artificial intelligence models broke the process that protects sensitive online data Anthropic announced this week that one of the company’s artificial intelligence models had cracked an advanced form of encryption , the process that protects sensitive online data and provides the foundation for a secure internet. The AI firm stated on Monday that it would delay the release of its latest model by at least six weeks to address safety issues. The cryptography breakthrough has contributed to growing public fears that a foundational pillar of modern digital life is cracking, in part fueled by rumors among computer scientists. Over recent months, a series of high-profile cyber-attacks and digital service outages – the causes of which have varied and only sometimes related to AI – have added to a sense that the world is entering a chaotic era for cybersecurity and the safety of personal data. Continue reading...
+Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries A coalition of US tech companies including Anthropic, Microsoft and OpenAI have urged organisations to implement advanced encryption across their systems as soon as possible, with one leading industry figure warning: “Do not ignore this.” The statement followed a notice from the US National Security Agency (NSA) that unspecified discoveries by leading AI companies posed “a significant threat to cryptographic systems protecting sensitive information”. Continue reading...
 
 ---
 
-## 5. Did Anthropic just break encryption? - video
+## 6. No 10 says UK has ‘some of strongest defences in world’ after tech giants’ encryption warning; Bitcoin tumbles most in four years – as it happened
 **Source:** AI (artificial intelligence) | The Guardian
 **Category:** Security
 **Language:** EN
-**Score:** 19
-**Link:** https://www.theguardian.com/science/video/2026/dec/02/did-anthropic-just-break-encryption-video
+**Score:** 21
+**Link:** https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates
 
-For days, rumours circulated that leading AI companies were sitting on a ‘bombshell’ revelation about encryption, the process that keeps sensitive electronic information safe from prying eyes. On Monday, details finally emerged around a startling breakthrough in mathematics, and thus cryptography, by the company Anthropic . To find out what the breakthrough is and what it could mean for cybersecurity in practice, Ian Sample speaks to Chris Peikert, professor of computer science and engineering at the University of Michigan Continue reading...
+Andy Burnham says ‘we all need to be concerned’ about speed of AI, but not ‘alarmed’ This week, the National Security Agency told operators of national security systems to accelerate their move to post-quantum cryptography immediately, and eight of the largest technology companies backed the call. Andersen Cheng, a London-based cyber security entrepreneur and chief executive at Post-Quantum, agrees, but warns that migration “will take many years”. Two points need saying plainly. First, no one has publicly shown that RSA [encryption] is broken, and US agencies say there is no immediate, widespread threat. Second, that is no comfort. Adversaries are collecting encrypted traffic today so they can read it once the means exist. This is ‘harvest now, decrypt later’, a threat Post-Quantum identified in 2016. AI-assisted research, not only quantum computing, has shortened the time left for a safe migration. The research Anthropic published shows that no single family of mathematics should be trusted alone. For ten years we have warned that encrypted data stolen today will be read tomorrow. This week, tomorrow moved closer. Nobody should wait for proof that a system is broken, because by then the data is already gone. Start with what matters most, make it quantum-safe end to end, and keep a way to communicate when the main network cannot be trusted. Frontier SI [super intelligence] have engaged with the US government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use”. NSS [national security systems], critical infrastructure, and nearly every other facet of modern technology depend on cryptography for secure communications and trusted systems. Adversaries are already collecting encrypted information to decrypt once the capabilities become available. Today’s advisory from our US counterparts, NSA, which discusses a threat to certain forms of cryptographic systems currently in use, reflects the importance of our advice that organisations with high value data, running critical systems, or with complex technical dependencies, should be working towards the NCSC’s advised timelines to post-quantum cryptography (PQC) migration , with a particular focus on completing the highest priority actions by 1 January 2031. Continue reading...
 
 ---
 
-## 6. Did Anthropic just break encryption? – podcast
-**Source:** AI (artificial intelligence) | The Guardian
+## 7. DoorDash systems were hacked using ‘automated AI tools’
+**Source:** The Verge
 **Category:** Security
 **Language:** EN
-**Score:** 19
-**Link:** https://www.theguardian.com/science/audio/2026/dec/02/did-anthropic-just-break-encryption-podcast
+**Score:** 20
+**Link:** https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach
 
-For days, rumours circulated that leading AI companies were sitting on a ‘bombshell’ revelation about encryption, the process that keeps sensitive electronic information safe from prying eyes. On Monday, details finally emerged around a startling breakthrough in mathematics, and thus cryptography, by the company Anthropic . To find out what the breakthrough is and what it could mean for cybersecurity in practice, Ian Sample speaks to Chris Peikert, professor of computer science and engineering at the University of Michigan Clip: GB News What is Anthropic’s encryption breakthrough and how will it affect data security? Continue reading...
-
----
-
-## 7. ‘A line in the sand’: how Andy Burnham woke up to AI risks
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** General
-**Language:** EN
-**Score:** 19
-**Link:** https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards
-
-Cyber-attack on government department compels PM to try to position UK as a global dealmaker on AI controls Andy Burnham looked spooked on Monday as he told MPs the moment had come to “draw a line in the sand” over AI risks. The AI-enabled hack that brought down the Department for Work and Pensions’ IT systems over the weekend seemed to have rattled the British prime ministerand he was talking with urgency about preventing “potentially significant consequences for harm”. Continue reading...
+DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted. "The user data impacted […]
 
 ---
 
-## 8. OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours
+## 8. US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’
 **Source:** Technology | The Guardian
-**Category:** Security
+**Category:** Research integrity
 **Language:** EN
 **Score:** 18
-**Link:** https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours
+**Link:** https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation
 
-Expert taken aback by speed at which challenge, which took humans five months to compile, was overcome OpenAI’s frontier model has cracked the most difficult cyber-challenge ever set by the UK’s AI Security Institute (AISI), taking just over five hours to solve a problem that took a team of human experts five months to set. In the latest leap forward in AI’s capacity to mount sophisticated attacks, GPT-6.2 Astra solved the problem by coming up with original and experimental hacking tactics in a way never seen before in the government body’s testing. Continue reading...
+Americans are calling for oversight as AI-empowered safety threats, hacking incidents and scamming accelerate. But legislation isn’t on the federal agenda Even as some AI safety researchers call unrestricted artificial intelligence development an existential threat to humanity, the posture of the Trump administration has been to fight regulation. In the name of AI development, Donald Trump scuttled the firing of Jensen Huang, Nvidia’s CEO, despite open questions about whether he had given an alleged Chinese spy access to restricted technology. Congress has not passed a single piece of legislation to mitigate the risks of AI development by American firms. And even if it did, given Trump’s views, that legislation would be vetoed. Continue reading...
 
 ---
 
@@ -99,13 +99,13 @@ As tech, travel and banking failures sweep the US, analysts and cyber-security d
 
 ---
 
-## 10. Humans Have Rights. Machines Do Not.
-**Source:** Schneier on Security
-**Category:** Security
+## 10. Is the UK government prepared for an AI attack? – podcast
+**Source:** Technology | The Guardian
+**Category:** General
 **Language:** EN
 **Score:** 17
-**Link:** https://www.schneier.com/blog/archives/2026/11/humans-have-rights-machines-do-not.html
+**Link:** https://www.theguardian.com/politics/audio/2026/dec/03/is-the-uk-government-prepared-for-an-ai-attack-podcast
 
-This essay originally appeared in Tech Policy Press . Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company made two arguments. One, that the chatbot’s words were speech that its users had a First Amendment right to receive. And two, that Character.AI was a service rather than a product—so product-liability law could not touch it. In May 2025, Judge Anne Conway accepted neither...
+Earlier this week, Andy Burnham seemed taken aback by the strength of the threat that AI posed after a cyber-attack on the Department for Work and Pensions. Speaking to MPs at the liaison committee, he said AI was reaching a dangerous tipping point. Now, a further warning has emerged from firms including OpenAI and Anthropic that stronger safeguards are needed urgently to protect our data. Is the UK government behind the curve on AI threats, and what can it do? You can read about senior Labour MP’s concerns about AI safety here Tell us what you think of Guardian podcasts with our survey here Send questions for Pippa and Kiran to politicsweeklyuk@theguardian.com Watch episodes of Politics Weekly on our YouTube channel here Continue reading...
 
 ---
