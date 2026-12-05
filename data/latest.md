@@ -1,4 +1,4 @@
-# AI Fail Watch – 2026-12-04
+# AI Fail Watch – 2026-12-05
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -11,7 +11,18 @@ What if you could ask your AI assistant how any app works and get a real answer,
 
 ---
 
-## 2. Has AI cracked encryption? - The Latest
+## 2. How a ‘completely fake’ phone call is linked to MI6 chief’s warning about Russian cyber-attacks
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** Legal
+**Language:** EN
+**Score:** 35
+**Link:** https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks
+
+AI is being used to drive mistrust and escalate conflict between UK, France and Russia amid war in Ukraine, says Blaise Metreweli MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare The head of Britain’s overseas intelligence service has warned of AI being used to “accelerate conflict” and “drive mistrust”, while laying blame on Russia for its “fake story” portraying France and the UK as hostile powers in a dubious transcript of a phone call . Speaking in Doha on Saturday, Blaise Metreweli said the “peril is real” with reference to a spate of AI-enabled cyber-attacks as well as the “dangerous” fake news spread by Russian media “just this week”. Continue reading...
+
+---
+
+## 3. Has AI cracked encryption? - The Latest
 **Source:** AI (artificial intelligence) | The Guardian
 **Category:** Legal
 **Language:** EN
@@ -22,7 +33,7 @@ Tech companies and governments are warning that AI breakthroughs could pose a se
 
 ---
 
-## 3. ‘No longer a drill’: has AI cracked encryption? – The Latest
+## 4. ‘No longer a drill’: has AI cracked encryption? – The Latest
 **Source:** AI (artificial intelligence) | The Guardian
 **Category:** Legal
 **Language:** EN
@@ -33,51 +44,18 @@ Tech companies and governments are warning that AI breakthroughs could pose a se
 
 ---
 
-## 4. Australia’s planned AI copyright shake-up in doubt as Coalition declares it’s ‘not convinced’
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** Legal
-**Language:** EN
-**Score:** 28
-**Link:** https://www.theguardian.com/australia-news/2026/dec/04/ai-copyright-law-datacentres-australia-coalition
-
-Labor government expected to release draft laws covering datacentres, copyright, privacy and security in 2027 Get our daily political email , free app or daily news podcast The Coalition has declared big AI “hasn’t made a convincing case” to change Australian copyright law, with resistance firming to Labor’s looming legislation threatening to shatter hopes of bipartisan cooperation. Guardian Australia understands the draft laws – covering datacentres, copyright, and privacy and safety issues – will not be released this year, as Anthony Albanese had pledged in September. Continue reading...
-
----
-
-## 5. ‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption
+## 5. MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare
 **Source:** Technology | The Guardian
 **Category:** Legal
 **Language:** EN
-**Score:** 21
-**Link:** https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption
+**Score:** 19
+**Link:** https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning
 
-Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries A coalition of US tech companies including Anthropic, Microsoft and OpenAI have urged organisations to implement advanced encryption across their systems as soon as possible, with one leading industry figure warning: “Do not ignore this.” The statement followed a notice from the US National Security Agency (NSA) that unspecified discoveries by leading AI companies posed “a significant threat to cryptographic systems protecting sensitive information”. Continue reading...
-
----
-
-## 6. No 10 says UK has ‘some of strongest defences in world’ after tech giants’ encryption warning; Bitcoin tumbles most in four years – as it happened
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** Security
-**Language:** EN
-**Score:** 21
-**Link:** https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates
-
-Andy Burnham says ‘we all need to be concerned’ about speed of AI, but not ‘alarmed’ This week, the National Security Agency told operators of national security systems to accelerate their move to post-quantum cryptography immediately, and eight of the largest technology companies backed the call. Andersen Cheng, a London-based cyber security entrepreneur and chief executive at Post-Quantum, agrees, but warns that migration “will take many years”. Two points need saying plainly. First, no one has publicly shown that RSA [encryption] is broken, and US agencies say there is no immediate, widespread threat. Second, that is no comfort. Adversaries are collecting encrypted traffic today so they can read it once the means exist. This is ‘harvest now, decrypt later’, a threat Post-Quantum identified in 2016. AI-assisted research, not only quantum computing, has shortened the time left for a safe migration. The research Anthropic published shows that no single family of mathematics should be trusted alone. For ten years we have warned that encrypted data stolen today will be read tomorrow. This week, tomorrow moved closer. Nobody should wait for proof that a system is broken, because by then the data is already gone. Start with what matters most, make it quantum-safe end to end, and keep a way to communicate when the main network cannot be trusted. Frontier SI [super intelligence] have engaged with the US government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use”. NSS [national security systems], critical infrastructure, and nearly every other facet of modern technology depend on cryptography for secure communications and trusted systems. Adversaries are already collecting encrypted information to decrypt once the capabilities become available. Today’s advisory from our US counterparts, NSA, which discusses a threat to certain forms of cryptographic systems currently in use, reflects the importance of our advice that organisations with high value data, running critical systems, or with complex technical dependencies, should be working towards the NCSC’s advised timelines to post-quantum cryptography (PQC) migration , with a particular focus on completing the highest priority actions by 1 January 2031. Continue reading...
+Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency Why has MI6 chief issued warnings about Russian AI cyber-attacks? The head of Britain’s foreign intelligence agency has warned of the “potentially catastrophic risks” of AI, including greater Russian use of cognitive warfare. Blaise Metreweli said war was “spreading into new dimensions”, including “into space and below ground”. She added: “The frontline has edged ever closer to home, with drones, sabotage, assassination plots, cyber and cognitive warfare designed to divide us and disrupt our democracies.” Continue reading...
 
 ---
 
-## 7. DoorDash systems were hacked using ‘automated AI tools’
-**Source:** The Verge
-**Category:** Security
-**Language:** EN
-**Score:** 20
-**Link:** https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach
-
-DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted. "The user data impacted […]
-
----
-
-## 8. US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’
+## 6. US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’
 **Source:** Technology | The Guardian
 **Category:** Research integrity
 **Language:** EN
@@ -88,7 +66,7 @@ Americans are calling for oversight as AI-empowered safety threats, hacking inci
 
 ---
 
-## 9. How freaked out should we be? After mass outages, experts tell us how close we are to ‘doomsday’
+## 7. How freaked out should we be? After mass outages, experts tell us how close we are to ‘doomsday’
 **Source:** Technology | The Guardian
 **Category:** Security
 **Language:** EN
@@ -99,13 +77,35 @@ As tech, travel and banking failures sweep the US, analysts and cyber-security d
 
 ---
 
-## 10. Is the UK government prepared for an AI attack? – podcast
-**Source:** Technology | The Guardian
+## 8. If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia
+**Source:** AI (artificial intelligence) | The Guardian
 **Category:** General
 **Language:** EN
-**Score:** 17
-**Link:** https://www.theguardian.com/politics/audio/2026/dec/03/is-the-uk-government-prepared-for-an-ai-attack-podcast
+**Score:** 15
+**Link:** https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next
 
-Earlier this week, Andy Burnham seemed taken aback by the strength of the threat that AI posed after a cyber-attack on the Department for Work and Pensions. Speaking to MPs at the liaison committee, he said AI was reaching a dangerous tipping point. Now, a further warning has emerged from firms including OpenAI and Anthropic that stronger safeguards are needed urgently to protect our data. Is the UK government behind the curve on AI threats, and what can it do? You can read about senior Labour MP’s concerns about AI safety here Tell us what you think of Guardian podcasts with our survey here Send questions for Pippa and Kiran to politicsweeklyuk@theguardian.com Watch episodes of Politics Weekly on our YouTube channel here Continue reading...
+The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional action The six biggest moments from Jensen Huang’s grilling in Congress A committee of US senators grilled the Nvidia CEO, Jensen Huang , for more than three hours on Thursday. He sits at the center of an international espionage scandal involving a romantic affair with an alleged Chinese spy and accusations that the company was party to a chip-smuggling operation in China. By the end of the hearing, the senators indicated this inquiry was just the beginning. It was clear the lawmakers’ scrutiny of Nvidia’s chip diversion to China and Huang’s embarrassing affairs with the alleged spy Alice Huang, along with at least two company employees, would continue to be problems for the Silicon Valley titan. Continue reading...
+
+---
+
+## 9. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
+**Source:** Biz & IT - Ars Technica
+**Category:** Security
+**Language:** EN
+**Score:** 14
+**Link:** https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/
+
+New algorithm is wildly impractical. Here's why it matters anyway.
+
+---
+
+## 10. Amazon says hackers' AI agents found and exploited 0-day with little human input
+**Source:** Biz & IT - Ars Technica
+**Category:** Security
+**Language:** EN
+**Score:** 14
+**Link:** https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
+
+The Cairn AI framework is proving to be a boon for defenders and attackers.
 
 ---
