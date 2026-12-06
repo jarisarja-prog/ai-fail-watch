@@ -1,4 +1,4 @@
-# AI Fail Watch – 2026-12-05
+# AI Fail Watch – 2026-12-06
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -22,29 +22,7 @@ AI is being used to drive mistrust and escalate conflict between UK, France and 
 
 ---
 
-## 3. Has AI cracked encryption? - The Latest
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** Legal
-**Language:** EN
-**Score:** 28
-**Link:** https://www.theguardian.com/news/video/2026/dec/03/has-ai-cracked-encryption-the-latest
-
-Tech companies and governments are warning that AI breakthroughs could pose a serious threat to the encryption systems that protect sensitive information such as passwords, bank accounts and national intelligence. OpenAI, Anthropic and Google are among a coalition of major tech companies urging organisations to upgrade to more advanced encryption as soon as possible. It comes after the US National Security Agency issued an alert about the danger recent discoveries made by AI companies could pose to encryption. So is our data safe and will it stay that way? Michael Safi asks global technology reporter Aisha Down Continue reading...
-
----
-
-## 4. ‘No longer a drill’: has AI cracked encryption? – The Latest
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** Legal
-**Language:** EN
-**Score:** 28
-**Link:** https://www.theguardian.com/news/audio/2026/dec/03/no-longer-a-drill-has-ai-cracked-encryption-the-latest
-
-Tech companies and governments are warning that AI breakthroughs could pose a serious threat to the encryption systems that protect sensitive information such as passwords, bank accounts and national intelligence. OpenAI, Anthropic and Google are among a coalition of major tech companies urging organisations to upgrade to more advanced encryption as soon as possible. It comes after the US National Security Agency issued an alert about the danger recent discoveries made by AI companies could pose to encryption. So is our data safe and will it stay that way? Michael Safi asks global technology reporter Aisha Down – watch on YouTube Continue reading...
-
----
-
-## 5. MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare
+## 3. MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare
 **Source:** Technology | The Guardian
 **Category:** Legal
 **Language:** EN
@@ -55,7 +33,7 @@ Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ev
 
 ---
 
-## 6. US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’
+## 4. US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’
 **Source:** Technology | The Guardian
 **Category:** Research integrity
 **Language:** EN
@@ -66,7 +44,7 @@ Americans are calling for oversight as AI-empowered safety threats, hacking inci
 
 ---
 
-## 7. How freaked out should we be? After mass outages, experts tell us how close we are to ‘doomsday’
+## 5. How freaked out should we be? After mass outages, experts tell us how close we are to ‘doomsday’
 **Source:** Technology | The Guardian
 **Category:** Security
 **Language:** EN
@@ -77,7 +55,18 @@ As tech, travel and banking failures sweep the US, analysts and cyber-security d
 
 ---
 
-## 8. If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia
+## 6. OpenAI and Anthropic found ‘weaknesses’ in internet cryptography
+**Source:** The Verge
+**Category:** Security
+**Language:** EN
+**Score:** 17
+**Link:** https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography
+
+OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the "frontier SI companies" referred to […]
+
+---
+
+## 7. If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia
 **Source:** AI (artificial intelligence) | The Guardian
 **Category:** General
 **Language:** EN
@@ -88,7 +77,7 @@ The scandal has brought about rare bipartisan unity and fury – this may only b
 
 ---
 
-## 9. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
+## 8. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
 **Source:** Biz & IT - Ars Technica
 **Category:** Security
 **Language:** EN
@@ -99,7 +88,7 @@ New algorithm is wildly impractical. Here's why it matters anyway.
 
 ---
 
-## 10. Amazon says hackers' AI agents found and exploited 0-day with little human input
+## 9. Amazon says hackers' AI agents found and exploited 0-day with little human input
 **Source:** Biz & IT - Ars Technica
 **Category:** Security
 **Language:** EN
@@ -107,5 +96,16 @@ New algorithm is wildly impractical. Here's why it matters anyway.
 **Link:** https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
 
 The Cairn AI framework is proving to be a boon for defenders and attackers.
+
+---
+
+## 10. From global regulation to ‘kill switch’: five ways the world could rein in AI
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** Legal
+**Language:** EN
+**Score:** 14
+**Link:** https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch
+
+As protests against the technology grow around the globe, here are some of the options for curbing its development Protesters will lead a “march against the machines” in London on Saturday as concerns mount over the impact of powerful AI systems . AI is a contentious political issue and voters are reacting to it, including rising up against the datacentres that are the central nervous systems of the technology. Here we explore ideas for reining in AI development or, as some hope, stopping it outright . Continue reading...
 
 ---
