@@ -1,4 +1,4 @@
-# AI Fail Watch – 2026-12-06
+# AI Fail Watch – 2026-12-07
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -22,7 +22,40 @@ AI is being used to drive mistrust and escalate conflict between UK, France and 
 
 ---
 
-## 3. MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare
+## 3. Privacy Violations in LLMs
+**Source:** Schneier on Security
+**Category:** Security
+**Language:** EN
+**Score:** 35
+**Link:** https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html
+
+Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data. Over a five-month period from July through November 2026, we submitted approximately two million prompts containing unique URLs and canary token credentials to widely used AI services and monitored what happened after inference. Our investigation uncovered three significant findings:...
+
+---
+
+## 4. AI is raising concerns over digital security: tell us how you are responding
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** Security
+**Language:** EN
+**Score:** 29
+**Link:** https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding
+
+How do you feel about the recent run of cyber-attacks and warnings? Have you changed your behaviour? Are you using low-tech alternatives? Concerns are growing about threats to the security of digital systems, amid a spate of cyber-attacks on high-profile businesses and institutions , warnings that AI is adding to the threat and fears about future vulnerabilities in encryption . Areas that are at risk include online shopping, internet banking, email privacy and corporate computer systems. Continue reading...
+
+---
+
+## 5. AI-generated music left unlabelled on major streaming platforms, industry report finds
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** Security
+**Language:** EN
+**Score:** 25
+**Link:** https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report
+
+Well-known AI artists such as Sienna Rose and Enlly Blue did not have releases labelled as such on some platforms AI-generated music with millions of plays is being streamed unlabelled across major platforms, according to a leaked report from one of the world’s biggest record companies. Research seen by the Guardian through industry sources showed that services such as Spotify, YouTube and Apple Music were not disclaiming when some “artists” and discographies were created entirely with AI. Continue reading...
+
+---
+
+## 6. MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare
 **Source:** Technology | The Guardian
 **Category:** Legal
 **Language:** EN
@@ -33,7 +66,7 @@ Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ev
 
 ---
 
-## 4. US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’
+## 7. US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’
 **Source:** Technology | The Guardian
 **Category:** Research integrity
 **Language:** EN
@@ -44,7 +77,7 @@ Americans are calling for oversight as AI-empowered safety threats, hacking inci
 
 ---
 
-## 5. How freaked out should we be? After mass outages, experts tell us how close we are to ‘doomsday’
+## 8. How freaked out should we be? After mass outages, experts tell us how close we are to ‘doomsday’
 **Source:** Technology | The Guardian
 **Category:** Security
 **Language:** EN
@@ -55,18 +88,7 @@ As tech, travel and banking failures sweep the US, analysts and cyber-security d
 
 ---
 
-## 6. OpenAI and Anthropic found ‘weaknesses’ in internet cryptography
-**Source:** The Verge
-**Category:** Security
-**Language:** EN
-**Score:** 17
-**Link:** https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography
-
-OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the "frontier SI companies" referred to […]
-
----
-
-## 7. If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia
+## 9. If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia
 **Source:** AI (artificial intelligence) | The Guardian
 **Category:** General
 **Language:** EN
@@ -77,7 +99,7 @@ The scandal has brought about rare bipartisan unity and fury – this may only b
 
 ---
 
-## 8. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
+## 10. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
 **Source:** Biz & IT - Ars Technica
 **Category:** Security
 **Language:** EN
@@ -85,27 +107,5 @@ The scandal has brought about rare bipartisan unity and fury – this may only b
 **Link:** https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/
 
 New algorithm is wildly impractical. Here's why it matters anyway.
-
----
-
-## 9. Amazon says hackers' AI agents found and exploited 0-day with little human input
-**Source:** Biz & IT - Ars Technica
-**Category:** Security
-**Language:** EN
-**Score:** 14
-**Link:** https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
-
-The Cairn AI framework is proving to be a boon for defenders and attackers.
-
----
-
-## 10. From global regulation to ‘kill switch’: five ways the world could rein in AI
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** Legal
-**Language:** EN
-**Score:** 14
-**Link:** https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch
-
-As protests against the technology grow around the globe, here are some of the options for curbing its development Protesters will lead a “march against the machines” in London on Saturday as concerns mount over the impact of powerful AI systems . AI is a contentious political issue and voters are reacting to it, including rising up against the datacentres that are the central nervous systems of the technology. Here we explore ideas for reining in AI development or, as some hope, stopping it outright . Continue reading...
 
 ---
