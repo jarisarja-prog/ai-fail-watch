@@ -1,4 +1,4 @@
-# AI Fail Watch – 2026-12-07
+# AI Fail Watch – 2026-12-08
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -11,18 +11,7 @@ What if you could ask your AI assistant how any app works and get a real answer,
 
 ---
 
-## 2. How a ‘completely fake’ phone call is linked to MI6 chief’s warning about Russian cyber-attacks
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** Legal
-**Language:** EN
-**Score:** 35
-**Link:** https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks
-
-AI is being used to drive mistrust and escalate conflict between UK, France and Russia amid war in Ukraine, says Blaise Metreweli MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare The head of Britain’s overseas intelligence service has warned of AI being used to “accelerate conflict” and “drive mistrust”, while laying blame on Russia for its “fake story” portraying France and the UK as hostile powers in a dubious transcript of a phone call . Speaking in Doha on Saturday, Blaise Metreweli said the “peril is real” with reference to a spate of AI-enabled cyber-attacks as well as the “dangerous” fake news spread by Russian media “just this week”. Continue reading...
-
----
-
-## 3. Privacy Violations in LLMs
+## 2. Privacy Violations in LLMs
 **Source:** Schneier on Security
 **Category:** Security
 **Language:** EN
@@ -30,6 +19,17 @@ AI is being used to drive mistrust and escalate conflict between UK, France and 
 **Link:** https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html
 
 Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data. Over a five-month period from July through November 2026, we submitted approximately two million prompts containing unique URLs and canary token credentials to widely used AI services and monitored what happened after inference. Our investigation uncovered three significant findings:...
+
+---
+
+## 3. New York Times sues Elon Musk’s AI company for copyright infringement
+**Source:** Technology | The Guardian
+**Category:** Legal
+**Language:** EN
+**Score:** 30
+**Link:** https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement
+
+Lawsuit against SpaceXSI seeks billions in damages and claims Grok chatbot ‘recites Times content verbatim’ The New York Times has sued Elon Musk’s ⁠artificial intelligence company, claiming it misused millions ⁠of the ​news organisation’s articles without permission to train its Grok chatbot. The lawsuit filed in San Francisco’s federal court on Monday requests billions of dollars in damages, claiming SpaceX Super Intelligence (SpaceXSI) ⁠infringes the Times’s copyrights and diverts its web traffic to Grok. Continue reading...
 
 ---
 
@@ -55,25 +55,25 @@ Well-known AI artists such as Sienna Rose and Enlly Blue did not have releases l
 
 ---
 
-## 6. MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare
-**Source:** Technology | The Guardian
-**Category:** Legal
+## 6. Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** General
 **Language:** EN
-**Score:** 19
-**Link:** https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning
+**Score:** 21
+**Link:** https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users
 
-Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency Why has MI6 chief issued warnings about Russian AI cyber-attacks? The head of Britain’s foreign intelligence agency has warned of the “potentially catastrophic risks” of AI, including greater Russian use of cognitive warfare. Blaise Metreweli said war was “spreading into new dimensions”, including “into space and below ground”. She added: “The frontline has edged ever closer to home, with drones, sabotage, assassination plots, cyber and cognitive warfare designed to divide us and disrupt our democracies.” Continue reading...
+Former deputy PM warns of dangers of children believing they are talking to a ‘living, breathing thing’ as most chatbots escape social media ban Ministers must urgently legislate to protect children from agentic AI chatbots, Nick Clegg has said, as they are not covered by next year’s under-16 social media ban. The former deputy prime minister cited Meta’s Muse, an AI assistant launched in the UK last month with a cuddly-looking child-friendly avatar, when he warned of harms caused by children and vulnerable adults being fooled into thinking their personal AI is a “living, breathing thing that has got emotions”. Continue reading...
 
 ---
 
-## 7. US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’
-**Source:** Technology | The Guardian
-**Category:** Research integrity
+## 7. Global labor unions call for AI regulation to tackle ‘significant risks’ to workers
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** Legal
 **Language:** EN
-**Score:** 18
-**Link:** https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation
+**Score:** 21
+**Link:** https://www.theguardian.com/us-news/2026/dec/08/labor-union-issue-ai-regulation-report
 
-Americans are calling for oversight as AI-empowered safety threats, hacking incidents and scamming accelerate. But legislation isn’t on the federal agenda Even as some AI safety researchers call unrestricted artificial intelligence development an existential threat to humanity, the posture of the Trump administration has been to fight regulation. In the name of AI development, Donald Trump scuttled the firing of Jensen Huang, Nvidia’s CEO, despite open questions about whether he had given an alleged Chinese spy access to restricted technology. Congress has not passed a single piece of legislation to mitigate the risks of AI development by American firms. And even if it did, given Trump’s views, that legislation would be vetoed. Continue reading...
+AI increases productivity, but its adoption to manage workers harms them and their employers, report says The world’s largest trade union federation representing 200 million workers around the world is calling for vigorous AI regulations and worker protections, arguing that the technology could rapidly become a threat to worker rights. The International Trade Union Confederation (ITUC), whose 349 global affiliates include the AFL-CIO in the US, said in a new report released on Tuesday that governments must adopt “robust, well-enforced” regulations that ensure AI is used to support rather than harm workers. Continue reading...
 
 ---
 
@@ -88,18 +88,7 @@ As tech, travel and banking failures sweep the US, analysts and cyber-security d
 
 ---
 
-## 9. If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** General
-**Language:** EN
-**Score:** 15
-**Link:** https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next
-
-The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional action The six biggest moments from Jensen Huang’s grilling in Congress A committee of US senators grilled the Nvidia CEO, Jensen Huang , for more than three hours on Thursday. He sits at the center of an international espionage scandal involving a romantic affair with an alleged Chinese spy and accusations that the company was party to a chip-smuggling operation in China. By the end of the hearing, the senators indicated this inquiry was just the beginning. It was clear the lawmakers’ scrutiny of Nvidia’s chip diversion to China and Huang’s embarrassing affairs with the alleged spy Alice Huang, along with at least two company employees, would continue to be problems for the Silicon Valley titan. Continue reading...
-
----
-
-## 10. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
+## 9. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
 **Source:** Biz & IT - Ars Technica
 **Category:** Security
 **Language:** EN
@@ -107,5 +96,16 @@ The scandal has brought about rare bipartisan unity and fury – this may only b
 **Link:** https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/
 
 New algorithm is wildly impractical. Here's why it matters anyway.
+
+---
+
+## 10. Amazon says hackers' AI agents found and exploited 0-day with little human input
+**Source:** Biz & IT - Ars Technica
+**Category:** Security
+**Language:** EN
+**Score:** 14
+**Link:** https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
+
+The Cairn AI framework is proving to be a boon for defenders and attackers.
 
 ---
