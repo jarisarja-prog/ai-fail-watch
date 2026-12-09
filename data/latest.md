@@ -1,4 +1,4 @@
-# AI Fail Watch – 2026-12-08
+# AI Fail Watch – 2026-12-09
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -23,7 +23,7 @@ Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts
 ---
 
 ## 3. New York Times sues Elon Musk’s AI company for copyright infringement
-**Source:** Technology | The Guardian
+**Source:** AI (artificial intelligence) | The Guardian
 **Category:** Legal
 **Language:** EN
 **Score:** 30
@@ -33,25 +33,25 @@ Lawsuit against SpaceXSI seeks billions in damages and claims Grok chatbot ‘re
 
 ---
 
-## 4. AI is raising concerns over digital security: tell us how you are responding
-**Source:** AI (artificial intelligence) | The Guardian
+## 4. Anthropic bans using Claude chatbot to crack encryption systems
+**Source:** Technology | The Guardian
 **Category:** Security
 **Language:** EN
 **Score:** 29
-**Link:** https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding
+**Link:** https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption
 
-How do you feel about the recent run of cyber-attacks and warnings? Have you changed your behaviour? Are you using low-tech alternatives? Concerns are growing about threats to the security of digital systems, amid a spate of cyber-attacks on high-profile businesses and institutions , warnings that AI is adding to the threat and fears about future vulnerabilities in encryption . Areas that are at risk include online shopping, internet banking, email privacy and corporate computer systems. Continue reading...
+Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs Anthropic is banning the use of its flagship chatbot for research into cracking protections for secure communications and transactions across the internet, the company announced on Tuesday. The changes to Claude’s usage policy were announced as the US National Security Agency (NSA) reportedly weighed restrictions on AI-assisted research into cryptography and encryption. Concerns within governments worldwide and the tech industry are growing over whether AI could break critical encryption systems. Continue reading...
 
 ---
 
-## 5. AI-generated music left unlabelled on major streaming platforms, industry report finds
-**Source:** AI (artificial intelligence) | The Guardian
+## 5. Chinese open-weight AI found to be as good at cyber-attacks as restricted US models
+**Source:** Technology | The Guardian
 **Category:** Security
 **Language:** EN
-**Score:** 25
-**Link:** https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report
+**Score:** 21
+**Link:** https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute
 
-Well-known AI artists such as Sienna Rose and Enlly Blue did not have releases labelled as such on some platforms AI-generated music with millions of plays is being streamed unlabelled across major platforms, according to a leaked report from one of the world’s biggest record companies. Research seen by the Guardian through industry sources showed that services such as Spotify, YouTube and Apple Music were not disclaiming when some “artists” and discographies were created entirely with AI. Continue reading...
+Moonshot’s Kimi K3.1 Pro can equal Anthropic’s Mythos at hacking simulated business networks, AI Security Institute says An openly available Chinese AI model is now just as good at cyber-attacks as one of the US’s most powerful restricted models, the UK AI Security Institute has found, adding to concerns about the proliferating use of the technology among “bad guys” intent on causing hacking havoc. Kimi K3.1 Pro – a model released by the Beijing-based company Moonshot AI this autumn – performed just as well at hacking into a simulated business network and a vulnerable website as Anthropic’s Claude Mythos, a model so powerful that the US government banned its export for a while after it was launched in June. Under testing on a cyber range – a simulated environment – Kimi did not refuse any of the researchers’ hacking requests. Continue reading...
 
 ---
 
@@ -77,18 +77,29 @@ AI increases productivity, but its adoption to manage workers harms them and the
 
 ---
 
-## 8. How freaked out should we be? After mass outages, experts tell us how close we are to ‘doomsday’
-**Source:** Technology | The Guardian
+## 8. AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity
+**Source:** Schneier on Security
 **Category:** Security
 **Language:** EN
 **Score:** 18
-**Link:** https://www.theguardian.com/technology/2026/nov/23/tech-outages-security-experts
+**Link:** https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html
 
-As tech, travel and banking failures sweep the US, analysts and cyber-security directors discuss AI, underfunding and what keeps them up at night Grounded flights. Bank websites crashing. Microsoft Outlook outages grinding business operations to a halt. Zoom, Ikea, and PokerStars websites hacked. In the past weeks, there’s been a distinct sense that the complex systems that undergird our daily life might be on the verge of total collapse. Or, at the very least, they seem pretty wobbly. Even those who aren’t prone to conspiracy theories have been wondering out loud if these recent disruptions are somehow connected. Speculation runs wild about targeted cyber-attacks by Iranian hackers, or AI agents autonomously hacking critical (air traffic, banking) and not-so-critical (the Ikea website) infrastructure. Continue reading...
+This essay originally appeared in The Guardian . It’s been a crazy week for cryptography and AI. For those who aren’t following the details, cryptography is the complex mathematics of modern secret codes. It’s what lets us do email, banking and other transactions knowing our messages won’t be intercepted in transit. Getting that math right underpins pretty much all of computer security, which affects every aspect of our digital lives. And the same AI systems that have been producing fundamental advances in mathematics have suddenly gotten really good at breaking cryptographic algorithms: cryptanalysis. They’ve done it at least twice in the last week...
 
 ---
 
-## 9. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
+## 9. Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** Legal
+**Language:** EN
+**Score:** 16
+**Link:** https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time
+
+Democratic senator for Massachusetts issues warning against allowing tech companies to regulate themselves Executives who “set loose AI that puts people at risk” should face serious consequences including jail time “if someone gets hurt”, Elizabeth Warren has said. The Democratic senator for Massachusetts – poised to become chair of the Senate banking committee – issued a stark warning against allowing technology companies and executives to regulate themselves in a speech on Wednesday. Continue reading...
+
+---
+
+## 10. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
 **Source:** Biz & IT - Ars Technica
 **Category:** Security
 **Language:** EN
@@ -96,16 +107,5 @@ As tech, travel and banking failures sweep the US, analysts and cyber-security d
 **Link:** https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/
 
 New algorithm is wildly impractical. Here's why it matters anyway.
-
----
-
-## 10. Amazon says hackers' AI agents found and exploited 0-day with little human input
-**Source:** Biz & IT - Ars Technica
-**Category:** Security
-**Language:** EN
-**Score:** 14
-**Link:** https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
-
-The Cairn AI framework is proving to be a boon for defenders and attackers.
 
 ---
