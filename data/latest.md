@@ -1,4 +1,4 @@
-# AI Fail Watch – 2026-12-09
+# AI Fail Watch – 2026-12-10
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -22,62 +22,29 @@ Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts
 
 ---
 
-## 3. New York Times sues Elon Musk’s AI company for copyright infringement
+## 3. Anthropic bans using Claude chatbot to crack encryption systems
 **Source:** AI (artificial intelligence) | The Guardian
-**Category:** Legal
-**Language:** EN
-**Score:** 30
-**Link:** https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement
-
-Lawsuit against SpaceXSI seeks billions in damages and claims Grok chatbot ‘recites Times content verbatim’ The New York Times has sued Elon Musk’s ⁠artificial intelligence company, claiming it misused millions ⁠of the ​news organisation’s articles without permission to train its Grok chatbot. The lawsuit filed in San Francisco’s federal court on Monday requests billions of dollars in damages, claiming SpaceX Super Intelligence (SpaceXSI) ⁠infringes the Times’s copyrights and diverts its web traffic to Grok. Continue reading...
-
----
-
-## 4. Anthropic bans using Claude chatbot to crack encryption systems
-**Source:** Technology | The Guardian
 **Category:** Security
 **Language:** EN
-**Score:** 29
+**Score:** 33
 **Link:** https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption
 
 Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs Anthropic is banning the use of its flagship chatbot for research into cracking protections for secure communications and transactions across the internet, the company announced on Tuesday. The changes to Claude’s usage policy were announced as the US National Security Agency (NSA) reportedly weighed restrictions on AI-assisted research into cryptography and encryption. Concerns within governments worldwide and the tech industry are growing over whether AI could break critical encryption systems. Continue reading...
 
 ---
 
-## 5. Chinese open-weight AI found to be as good at cyber-attacks as restricted US models
-**Source:** Technology | The Guardian
+## 4. Chinese open-weight AI found to be as good at cyber-attacks as restricted US models
+**Source:** AI (artificial intelligence) | The Guardian
 **Category:** Security
 **Language:** EN
-**Score:** 21
+**Score:** 25
 **Link:** https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute
 
 Moonshot’s Kimi K3.1 Pro can equal Anthropic’s Mythos at hacking simulated business networks, AI Security Institute says An openly available Chinese AI model is now just as good at cyber-attacks as one of the US’s most powerful restricted models, the UK AI Security Institute has found, adding to concerns about the proliferating use of the technology among “bad guys” intent on causing hacking havoc. Kimi K3.1 Pro – a model released by the Beijing-based company Moonshot AI this autumn – performed just as well at hacking into a simulated business network and a vulnerable website as Anthropic’s Claude Mythos, a model so powerful that the US government banned its export for a while after it was launched in June. Under testing on a cyber range – a simulated environment – Kimi did not refuse any of the researchers’ hacking requests. Continue reading...
 
 ---
 
-## 6. Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** General
-**Language:** EN
-**Score:** 21
-**Link:** https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users
-
-Former deputy PM warns of dangers of children believing they are talking to a ‘living, breathing thing’ as most chatbots escape social media ban Ministers must urgently legislate to protect children from agentic AI chatbots, Nick Clegg has said, as they are not covered by next year’s under-16 social media ban. The former deputy prime minister cited Meta’s Muse, an AI assistant launched in the UK last month with a cuddly-looking child-friendly avatar, when he warned of harms caused by children and vulnerable adults being fooled into thinking their personal AI is a “living, breathing thing that has got emotions”. Continue reading...
-
----
-
-## 7. Global labor unions call for AI regulation to tackle ‘significant risks’ to workers
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** Legal
-**Language:** EN
-**Score:** 21
-**Link:** https://www.theguardian.com/us-news/2026/dec/08/labor-union-issue-ai-regulation-report
-
-AI increases productivity, but its adoption to manage workers harms them and their employers, report says The world’s largest trade union federation representing 200 million workers around the world is calling for vigorous AI regulations and worker protections, arguing that the technology could rapidly become a threat to worker rights. The International Trade Union Confederation (ITUC), whose 349 global affiliates include the AFL-CIO in the US, said in a new report released on Tuesday that governments must adopt “robust, well-enforced” regulations that ensure AI is used to support rather than harm workers. Continue reading...
-
----
-
-## 8. AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity
+## 5. AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity
 **Source:** Schneier on Security
 **Category:** Security
 **Language:** EN
@@ -88,7 +55,18 @@ This essay originally appeared in The Guardian . It’s been a crazy week for cr
 
 ---
 
-## 9. Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’
+## 6. Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** General
+**Language:** EN
+**Score:** 17
+**Link:** https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic
+
+The magazine says the Anthropic founder has played a ‘historic’ role in artificial intelligence development Time magazine has named Anthropic CEO and founder Dario Amodei its “Person of the Year”, citing his “historic” role in artificial intelligence development. “For pioneering a new form of intelligence, for giving voice to the promise and the risks of this new age, and for leading an epoch-­defining race, Dario Amodei is TIME’s 2026 Person of the Year,” Sam Jacobs, Time’s editor-in-chief, wrote in a letter to readers. Continue reading...
+
+---
+
+## 7. Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’
 **Source:** AI (artificial intelligence) | The Guardian
 **Category:** Legal
 **Language:** EN
@@ -99,7 +77,7 @@ Democratic senator for Massachusetts issues warning against allowing tech compan
 
 ---
 
-## 10. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
+## 8. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
 **Source:** Biz & IT - Ars Technica
 **Category:** Security
 **Language:** EN
@@ -107,5 +85,27 @@ Democratic senator for Massachusetts issues warning against allowing tech compan
 **Link:** https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/
 
 New algorithm is wildly impractical. Here's why it matters anyway.
+
+---
+
+## 9. Amazon says hackers' AI agents found and exploited 0-day with little human input
+**Source:** Biz & IT - Ars Technica
+**Category:** Security
+**Language:** EN
+**Score:** 14
+**Link:** https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
+
+The Cairn AI framework is proving to be a boon for defenders and attackers.
+
+---
+
+## 10. Chainalysis says hackers stole credentials and tokens for all of its customers
+**Source:** Biz & IT - Ars Technica
+**Category:** Security
+**Language:** EN
+**Score:** 13
+**Link:** https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/
+
+Company said a "multifront cyberattack" included AI agents and an on-path data snatch.
 
 ---
