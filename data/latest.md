@@ -1,4 +1,4 @@
-# AI Fail Watch – 2026-12-10
+# AI Fail Watch – 2026-12-11
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -22,18 +22,7 @@ Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts
 
 ---
 
-## 3. Anthropic bans using Claude chatbot to crack encryption systems
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** Security
-**Language:** EN
-**Score:** 33
-**Link:** https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption
-
-Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs Anthropic is banning the use of its flagship chatbot for research into cracking protections for secure communications and transactions across the internet, the company announced on Tuesday. The changes to Claude’s usage policy were announced as the US National Security Agency (NSA) reportedly weighed restrictions on AI-assisted research into cryptography and encryption. Concerns within governments worldwide and the tech industry are growing over whether AI could break critical encryption systems. Continue reading...
-
----
-
-## 4. Chinese open-weight AI found to be as good at cyber-attacks as restricted US models
+## 3. Chinese open-weight AI found to be as good at cyber-attacks as restricted US models
 **Source:** AI (artificial intelligence) | The Guardian
 **Category:** Security
 **Language:** EN
@@ -41,6 +30,17 @@ Concerns within governments worldwide and tech industry are growing after worryi
 **Link:** https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute
 
 Moonshot’s Kimi K3.1 Pro can equal Anthropic’s Mythos at hacking simulated business networks, AI Security Institute says An openly available Chinese AI model is now just as good at cyber-attacks as one of the US’s most powerful restricted models, the UK AI Security Institute has found, adding to concerns about the proliferating use of the technology among “bad guys” intent on causing hacking havoc. Kimi K3.1 Pro – a model released by the Beijing-based company Moonshot AI this autumn – performed just as well at hacking into a simulated business network and a vulnerable website as Anthropic’s Claude Mythos, a model so powerful that the US government banned its export for a while after it was launched in June. Under testing on a cyber range – a simulated environment – Kimi did not refuse any of the researchers’ hacking requests. Continue reading...
+
+---
+
+## 4. Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks
+**Source:** Technology | The Guardian
+**Category:** Legal
+**Language:** EN
+**Score:** 20
+**Link:** https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks
+
+Experts point the finger at AI for enabling rapid cyber disruption across multiple fronts, but Anthony Albanese’s government also does not escape blame Australian government says ‘AI in the hands of criminal gangs’ behind hack attacks on supermarkets and services Your personal information has been stolen in a cyber-attack. Can you sue? Last week, hundreds of finance companies organised an urgent meeting with Australia’s top cyber agency to discuss growing concerns about vulnerabilities in encryption systems . A coalition of US tech companies, including Anthropic, Microsoft and OpenAI, had urged organisations to implement advanced encryption across their systems as soon as possible, following a stark warning from the US National Security Agency that recent discoveries posed “a significant threat to cryptographic systems protecting sensitive information”. Continue reading...
 
 ---
 
@@ -56,7 +56,7 @@ This essay originally appeared in The Guardian . It’s been a crazy week for cr
 ---
 
 ## 6. Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’
-**Source:** AI (artificial intelligence) | The Guardian
+**Source:** Technology | The Guardian
 **Category:** General
 **Language:** EN
 **Score:** 17
@@ -66,7 +66,18 @@ The magazine says the Anthropic founder has played a ‘historic’ role in arti
 
 ---
 
-## 7. Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’
+## 7. Maryland declares state of emergency as cyber-attacks affect government websites across US
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** Legal
+**Language:** EN
+**Score:** 16
+**Link:** https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore
+
+Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites in the preceding days. Moore, a Democrat, became the first governor to issue an emergency declaration in response to the attacks, clearing the way for Maryland to rapidly implement regulatory changes and deploy state resources to confront the cybersecurity threat. Continue reading...
+
+---
+
+## 8. Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’
 **Source:** AI (artificial intelligence) | The Guardian
 **Category:** Legal
 **Language:** EN
@@ -77,7 +88,18 @@ Democratic senator for Massachusetts issues warning against allowing tech compan
 
 ---
 
-## 8. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
+## 9. We can’t let billionaire tech CEOs set the rules | Elizabeth Warren
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** General
+**Language:** EN
+**Score:** 15
+**Link:** https://www.theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang
+
+Executives who set loose AI, putting people at risk, should face serious consequences, even jail time, if someone gets hurt Last week, Americans witnessed on live television the dangers of letting AI companies regulate themselves. The testimony of the Nvidia CEO, Jensen Huang, shocked the US. Huang had proudly declared : “We don’t need any new laws. We don’t need new regulations.” But then, when called in front of Congress, he could not even explain how America’s advanced AI chips ended up in China – in violation of our export control laws. The good news is that we’ve dealt with challenges like this before Continue reading...
+
+---
+
+## 10. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
 **Source:** Biz & IT - Ars Technica
 **Category:** Security
 **Language:** EN
@@ -85,27 +107,5 @@ Democratic senator for Massachusetts issues warning against allowing tech compan
 **Link:** https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/
 
 New algorithm is wildly impractical. Here's why it matters anyway.
-
----
-
-## 9. Amazon says hackers' AI agents found and exploited 0-day with little human input
-**Source:** Biz & IT - Ars Technica
-**Category:** Security
-**Language:** EN
-**Score:** 14
-**Link:** https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
-
-The Cairn AI framework is proving to be a boon for defenders and attackers.
-
----
-
-## 10. Chainalysis says hackers stole credentials and tokens for all of its customers
-**Source:** Biz & IT - Ars Technica
-**Category:** Security
-**Language:** EN
-**Score:** 13
-**Link:** https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/
-
-Company said a "multifront cyberattack" included AI agents and an on-path data snatch.
 
 ---
