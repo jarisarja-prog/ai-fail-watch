@@ -1,4 +1,4 @@
-# AI Fail Watch – 2026-12-11
+# AI Fail Watch – 2026-12-12
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -22,18 +22,7 @@ Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts
 
 ---
 
-## 3. Chinese open-weight AI found to be as good at cyber-attacks as restricted US models
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** Security
-**Language:** EN
-**Score:** 25
-**Link:** https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute
-
-Moonshot’s Kimi K3.1 Pro can equal Anthropic’s Mythos at hacking simulated business networks, AI Security Institute says An openly available Chinese AI model is now just as good at cyber-attacks as one of the US’s most powerful restricted models, the UK AI Security Institute has found, adding to concerns about the proliferating use of the technology among “bad guys” intent on causing hacking havoc. Kimi K3.1 Pro – a model released by the Beijing-based company Moonshot AI this autumn – performed just as well at hacking into a simulated business network and a vulnerable website as Anthropic’s Claude Mythos, a model so powerful that the US government banned its export for a while after it was launched in June. Under testing on a cyber range – a simulated environment – Kimi did not refuse any of the researchers’ hacking requests. Continue reading...
-
----
-
-## 4. Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks
+## 3. Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks
 **Source:** Technology | The Guardian
 **Category:** Legal
 **Language:** EN
@@ -44,7 +33,7 @@ Experts point the finger at AI for enabling rapid cyber disruption across multip
 
 ---
 
-## 5. AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity
+## 4. AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity
 **Source:** Schneier on Security
 **Category:** Security
 **Language:** EN
@@ -52,6 +41,17 @@ Experts point the finger at AI for enabling rapid cyber disruption across multip
 **Link:** https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html
 
 This essay originally appeared in The Guardian . It’s been a crazy week for cryptography and AI. For those who aren’t following the details, cryptography is the complex mathematics of modern secret codes. It’s what lets us do email, banking and other transactions knowing our messages won’t be intercepted in transit. Getting that math right underpins pretty much all of computer security, which affects every aspect of our digital lives. And the same AI systems that have been producing fundamental advances in mathematics have suddenly gotten really good at breaking cryptographic algorithms: cryptanalysis. They’ve done it at least twice in the last week...
+
+---
+
+## 5. What did China get out of the Jensen Huang affair? The looming questions that need answers
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** Legal
+**Language:** EN
+**Score:** 17
+**Link:** https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry
+
+Lawmakers have promised more scrutiny into Nvidia, but even after two Senate hearings, answers remain elusive Nvidia’s CEO Jensen Huang sat with lawmakers once again this week to face questions on the global espionage scandal sparked by his affair with an alleged Chinese spy and his company’s knowledge about illegal chip smuggling. As with his earlier hearings, Thursday’s closed door session provided some fresh details about the saga while still leaving huge gaps in the overall understanding of the case. Lawmakers have promised more scrutiny of Nvidia and Huang’s affair in the coming weeks, including bringing in Howard Lutnick, US commerce secretary, to testify on 17 December in front of the Senate banking committee. The scandal continues to loom over Nvidia’s future while potentially carrying policy implications for how the US federal government regulates AI chips, an issue with immense geopolitical implications for the AI race with China. Continue reading...
 
 ---
 
@@ -88,7 +88,18 @@ Democratic senator for Massachusetts issues warning against allowing tech compan
 
 ---
 
-## 9. We can’t let billionaire tech CEOs set the rules | Elizabeth Warren
+## 9. Researchers derailed AI cyberattacks with video games
+**Source:** The Verge
+**Category:** Security
+**Language:** EN
+**Score:** 16
+**Link:** https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
+
+Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]
+
+---
+
+## 10. We can’t let billionaire tech CEOs set the rules | Elizabeth Warren
 **Source:** AI (artificial intelligence) | The Guardian
 **Category:** General
 **Language:** EN
@@ -96,16 +107,5 @@ Democratic senator for Massachusetts issues warning against allowing tech compan
 **Link:** https://www.theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang
 
 Executives who set loose AI, putting people at risk, should face serious consequences, even jail time, if someone gets hurt Last week, Americans witnessed on live television the dangers of letting AI companies regulate themselves. The testimony of the Nvidia CEO, Jensen Huang, shocked the US. Huang had proudly declared : “We don’t need any new laws. We don’t need new regulations.” But then, when called in front of Congress, he could not even explain how America’s advanced AI chips ended up in China – in violation of our export control laws. The good news is that we’ve dealt with challenges like this before Continue reading...
-
----
-
-## 10. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
-**Source:** Biz & IT - Ars Technica
-**Category:** Security
-**Language:** EN
-**Score:** 14
-**Link:** https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/
-
-New algorithm is wildly impractical. Here's why it matters anyway.
 
 ---
