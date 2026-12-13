@@ -1,4 +1,4 @@
-# AI Fail Watch – 2026-12-12
+# AI Fail Watch – 2026-12-13
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -56,7 +56,7 @@ Lawmakers have promised more scrutiny into Nvidia, but even after two Senate hea
 ---
 
 ## 6. Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’
-**Source:** Technology | The Guardian
+**Source:** AI (artificial intelligence) | The Guardian
 **Category:** General
 **Language:** EN
 **Score:** 17
@@ -77,18 +77,7 @@ Governor Wes Moore declares emergency as state shut down unemployment insurance 
 
 ---
 
-## 8. Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** Legal
-**Language:** EN
-**Score:** 16
-**Link:** https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time
-
-Democratic senator for Massachusetts issues warning against allowing tech companies to regulate themselves Executives who “set loose AI that puts people at risk” should face serious consequences including jail time “if someone gets hurt”, Elizabeth Warren has said. The Democratic senator for Massachusetts – poised to become chair of the Senate banking committee – issued a stark warning against allowing technology companies and executives to regulate themselves in a speech on Wednesday. Continue reading...
-
----
-
-## 9. Researchers derailed AI cyberattacks with video games
+## 8. Researchers derailed AI cyberattacks with video games
 **Source:** The Verge
 **Category:** Security
 **Language:** EN
@@ -99,7 +88,7 @@ Security firm Tracebit demonstrated that, in some cases, video games could distr
 
 ---
 
-## 10. We can’t let billionaire tech CEOs set the rules | Elizabeth Warren
+## 9. We can’t let billionaire tech CEOs set the rules | Elizabeth Warren
 **Source:** AI (artificial intelligence) | The Guardian
 **Category:** General
 **Language:** EN
@@ -107,5 +96,16 @@ Security firm Tracebit demonstrated that, in some cases, video games could distr
 **Link:** https://www.theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang
 
 Executives who set loose AI, putting people at risk, should face serious consequences, even jail time, if someone gets hurt Last week, Americans witnessed on live television the dangers of letting AI companies regulate themselves. The testimony of the Nvidia CEO, Jensen Huang, shocked the US. Huang had proudly declared : “We don’t need any new laws. We don’t need new regulations.” But then, when called in front of Congress, he could not even explain how America’s advanced AI chips ended up in China – in violation of our export control laws. The good news is that we’ve dealt with challenges like this before Continue reading...
+
+---
+
+## 10. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
+**Source:** Biz & IT - Ars Technica
+**Category:** Security
+**Language:** EN
+**Score:** 14
+**Link:** https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/
+
+New algorithm is wildly impractical. Here's why it matters anyway.
 
 ---
