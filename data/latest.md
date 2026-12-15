@@ -1,4 +1,4 @@
-# AI Fail Watch – 2026-12-13
+# AI Fail Watch – 2026-12-15
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -22,14 +22,14 @@ Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts
 
 ---
 
-## 3. Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks
-**Source:** Technology | The Guardian
-**Category:** Legal
+## 3. ‘It was abuse’: Paris Hilton leads charge against pornographic deepfakes
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** Security
 **Language:** EN
-**Score:** 20
-**Link:** https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks
+**Score:** 29
+**Link:** https://www.theguardian.com/lifeandstyle/2026/dec/14/paris-hilton-sexually-explicit-deepfakes
 
-Experts point the finger at AI for enabling rapid cyber disruption across multiple fronts, but Anthony Albanese’s government also does not escape blame Australian government says ‘AI in the hands of criminal gangs’ behind hack attacks on supermarkets and services Your personal information has been stolen in a cyber-attack. Can you sue? Last week, hundreds of finance companies organised an urgent meeting with Australia’s top cyber agency to discuss growing concerns about vulnerabilities in encryption systems . A coalition of US tech companies, including Anthropic, Microsoft and OpenAI, had urged organisations to implement advanced encryption across their systems as soon as possible, following a stark warning from the US National Security Agency that recent discoveries posed “a significant threat to cryptographic systems protecting sensitive information”. Continue reading...
+The 45-year-old has recently joined lawmakers on Capitol Hill to urge Congress to pass bipartisan Defiance Act More than two decades after a former boyfriend leaked an intimate video of her online without her consent, Paris Hilton is now at the forefront of the fight against deepfake pornography. In recent months, the 45-year-old has repeatedly joined lawmakers on Capitol Hill to urge Congress to pass the bipartisan Defiance Act, which originated in response to explicit deepfake images of Taylor Swift that went viral in 2024. The proposed legislation, which has passed the Senate, would allow victims of sexually explicit deepfakes to seek civil damages from the people who created or distributed the AI-generated images. Continue reading...
 
 ---
 
@@ -55,14 +55,14 @@ Lawmakers have promised more scrutiny into Nvidia, but even after two Senate hea
 
 ---
 
-## 6. Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** General
+## 6. ‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses
+**Source:** Technology | The Guardian
+**Category:** Legal
 **Language:** EN
-**Score:** 17
-**Link:** https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic
+**Score:** 16
+**Link:** https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks
 
-The magazine says the Anthropic founder has played a ‘historic’ role in artificial intelligence development Time magazine has named Anthropic CEO and founder Dario Amodei its “Person of the Year”, citing his “historic” role in artificial intelligence development. “For pioneering a new form of intelligence, for giving voice to the promise and the risks of this new age, and for leading an epoch-­defining race, Dario Amodei is TIME’s 2026 Person of the Year,” Sam Jacobs, Time’s editor-in-chief, wrote in a letter to readers. Continue reading...
+Exclusive: David Shoebridge rejects Labor’s mooted copyright reforms, potentially dooming its artificial intelligence plans Get our daily political email , free app or daily news podcast The Labor government must urgently implement strict controls on advanced artificial intelligence technology, the Greens leader, David Shoebridge, has demanded, warning that not doing so would be “gambling with our very survival on the planet”. As the prime minister, Anthony Albanese, met the bosses of OpenAI and Anthropic in Miami, Shoebridge said Australia should join with allies to limit “recursive self-improvement” (RSI) – when AI creates better versions of itself – a major concern for those frontier labs and tech experts. Continue reading...
 
 ---
 
@@ -77,29 +77,7 @@ Governor Wes Moore declares emergency as state shut down unemployment insurance 
 
 ---
 
-## 8. Researchers derailed AI cyberattacks with video games
-**Source:** The Verge
-**Category:** Security
-**Language:** EN
-**Score:** 16
-**Link:** https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
-
-Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]
-
----
-
-## 9. We can’t let billionaire tech CEOs set the rules | Elizabeth Warren
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** General
-**Language:** EN
-**Score:** 15
-**Link:** https://www.theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang
-
-Executives who set loose AI, putting people at risk, should face serious consequences, even jail time, if someone gets hurt Last week, Americans witnessed on live television the dangers of letting AI companies regulate themselves. The testimony of the Nvidia CEO, Jensen Huang, shocked the US. Huang had proudly declared : “We don’t need any new laws. We don’t need new regulations.” But then, when called in front of Congress, he could not even explain how America’s advanced AI chips ended up in China – in violation of our export control laws. The good news is that we’ve dealt with challenges like this before Continue reading...
-
----
-
-## 10. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
+## 8. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
 **Source:** Biz & IT - Ars Technica
 **Category:** Security
 **Language:** EN
@@ -107,5 +85,27 @@ Executives who set loose AI, putting people at risk, should face serious consequ
 **Link:** https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/
 
 New algorithm is wildly impractical. Here's why it matters anyway.
+
+---
+
+## 9. Amazon says hackers' AI agents found and exploited 0-day with little human input
+**Source:** Biz & IT - Ars Technica
+**Category:** Security
+**Language:** EN
+**Score:** 14
+**Link:** https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
+
+The Cairn AI framework is proving to be a boon for defenders and attackers.
+
+---
+
+## 10. AI keeps stranding hikers in the wilderness: ‘Talk to a human’
+**Source:** Technology | The Guardian
+**Category:** Education
+**Language:** EN
+**Score:** 14
+**Link:** https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers
+
+Search and rescue personnel worldwide are responding to incidents where people planned using chatbots – and got stuck This July, emergency responders rescued a hiker off Carson Peak after he had fallen 25ft down the slope, breaking half of his ribs. A month later, a search and rescue team helped three college students down Mount Shasta after the climbers’ planned eight-hour hike stretched into a two-day saga without adequate food or water. In October, a helicopter crew pulled a stranded hiker off Canada’s Crown Mountain when he found himself stuck on its “Widowmaker” ledge without appropriate gear. The common thread through each of the disasters: the hikers had planned their routes with the assistance of AI chatbots. Continue reading...
 
 ---
