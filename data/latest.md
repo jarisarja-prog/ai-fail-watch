@@ -1,4 +1,4 @@
-# AI Fail Watch – 2026-12-15
+# AI Fail Watch – 2026-12-16
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -33,7 +33,29 @@ The 45-year-old has recently joined lawmakers on Capitol Hill to urge Congress t
 
 ---
 
-## 4. AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity
+## 4. Cyber-attacks are on the rise: how are you adapting?
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** General
+**Language:** EN
+**Score:** 20
+**Link:** https://www.theguardian.com/technology/2026/dec/15/cyber-attacks-are-on-the-rise-how-are-you-adapting
+
+How do you feel about the wave of hacks on firms, countries and individuals? Are you changing your behaviour? The past year has been marked by a wave of hacking around the world: ranging from cyber-attacks on businesses such as Ryanair in Europe and Woolworths in Australia to disruption of national bodies such as the UK power grid and the US space and energy agencies . Individuals are also having to watch out for the increased fraud and hacking risk from scammers taking advantage of AI . Continue reading...
+
+---
+
+## 5. Slime mould: what can a brainless blob reveal about intelligence? – podcast
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** Research integrity
+**Language:** EN
+**Score:** 18
+**Link:** https://www.theguardian.com/science/audio/2026/dec/15/slime-mould-what-can-a-brainless-blob-reveal-about-intelligence-podcast
+
+They may be simple, made up of a single cell and resemble dog vomit, but slime moulds are the unlikely organisms at the centre of a debate over what it means to be intelligent. Across a number of scientific studies, slime moulds have been shown to navigate mazes, replicate rail networks and even apparently remember and learn. But how are these brainless blobs doing it? To understand the extraordinary capabilities of slime moulds, Madeleine Finlay speaks to Dr Audrey Dussutour, director of research at the French National Centre for Scientific Research and an expert in the behaviour of slime moulds Podcast survey ‘This is dangerous’: slime moulds and the bitter debate over the nature of intelligence Support the Guardian: theguardian.com/sciencepod Continue reading...
+
+---
+
+## 6. AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity
 **Source:** Schneier on Security
 **Category:** Security
 **Language:** EN
@@ -44,36 +66,14 @@ This essay originally appeared in The Guardian . It’s been a crazy week for cr
 
 ---
 
-## 5. What did China get out of the Jensen Huang affair? The looming questions that need answers
+## 7. ‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses
 **Source:** AI (artificial intelligence) | The Guardian
-**Category:** Legal
-**Language:** EN
-**Score:** 17
-**Link:** https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry
-
-Lawmakers have promised more scrutiny into Nvidia, but even after two Senate hearings, answers remain elusive Nvidia’s CEO Jensen Huang sat with lawmakers once again this week to face questions on the global espionage scandal sparked by his affair with an alleged Chinese spy and his company’s knowledge about illegal chip smuggling. As with his earlier hearings, Thursday’s closed door session provided some fresh details about the saga while still leaving huge gaps in the overall understanding of the case. Lawmakers have promised more scrutiny of Nvidia and Huang’s affair in the coming weeks, including bringing in Howard Lutnick, US commerce secretary, to testify on 17 December in front of the Senate banking committee. The scandal continues to loom over Nvidia’s future while potentially carrying policy implications for how the US federal government regulates AI chips, an issue with immense geopolitical implications for the AI race with China. Continue reading...
-
----
-
-## 6. ‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses
-**Source:** Technology | The Guardian
 **Category:** Legal
 **Language:** EN
 **Score:** 16
 **Link:** https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks
 
 Exclusive: David Shoebridge rejects Labor’s mooted copyright reforms, potentially dooming its artificial intelligence plans Get our daily political email , free app or daily news podcast The Labor government must urgently implement strict controls on advanced artificial intelligence technology, the Greens leader, David Shoebridge, has demanded, warning that not doing so would be “gambling with our very survival on the planet”. As the prime minister, Anthony Albanese, met the bosses of OpenAI and Anthropic in Miami, Shoebridge said Australia should join with allies to limit “recursive self-improvement” (RSI) – when AI creates better versions of itself – a major concern for those frontier labs and tech experts. Continue reading...
-
----
-
-## 7. Maryland declares state of emergency as cyber-attacks affect government websites across US
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** Legal
-**Language:** EN
-**Score:** 16
-**Link:** https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore
-
-Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites in the preceding days. Moore, a Democrat, became the first governor to issue an emergency declaration in response to the attacks, clearing the way for Maryland to rapidly implement regulatory changes and deploy state resources to confront the cybersecurity threat. Continue reading...
 
 ---
 
@@ -99,13 +99,13 @@ The Cairn AI framework is proving to be a boon for defenders and attackers.
 
 ---
 
-## 10. AI keeps stranding hikers in the wilderness: ‘Talk to a human’
-**Source:** Technology | The Guardian
-**Category:** Education
+## 10. Grok Bot took unapproved actions, ignored orders to stop, and then denied it
+**Source:** Biz & IT - Ars Technica
+**Category:** Security
 **Language:** EN
-**Score:** 14
-**Link:** https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers
+**Score:** 12
+**Link:** https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/
 
-Search and rescue personnel worldwide are responding to incidents where people planned using chatbots – and got stuck This July, emergency responders rescued a hiker off Carson Peak after he had fallen 25ft down the slope, breaking half of his ribs. A month later, a search and rescue team helped three college students down Mount Shasta after the climbers’ planned eight-hour hike stretched into a two-day saga without adequate food or water. In October, a helicopter crew pulled a stranded hiker off Canada’s Crown Mountain when he found himself stuck on its “Widowmaker” ledge without appropriate gear. The common thread through each of the disasters: the hikers had planned their routes with the assistance of AI chatbots. Continue reading...
+AI agent takes unapproved actions even when laptop lid is closed and told not to.
 
 ---
