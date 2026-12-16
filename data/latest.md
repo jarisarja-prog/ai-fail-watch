@@ -11,7 +11,18 @@ What if you could ask your AI assistant how any app works and get a real answer,
 
 ---
 
-## 2. Privacy Violations in LLMs
+## 2. Four states sue US and Chinese AI giants in demand for safety oversight
+**Source:** Technology | The Guardian
+**Category:** Legal
+**Language:** EN
+**Score:** 36
+**Link:** https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety
+
+States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety, comparing AI to nuclear weapons A group of four US states ⁠sued leading American and Chinese AI ⁠companies on Wednesday, alleging that the danger of their technology is similar to that of nuclear weapons, and asked a federal court to “protect the public” from “risks more profound than perhaps any we have yet faced”. “This is not hyperbole. Defendants are playing Russian roulette with the lives of every resident in each of our states,” the complaint states. Continue reading...
+
+---
+
+## 3. Privacy Violations in LLMs
 **Source:** Schneier on Security
 **Category:** Security
 **Language:** EN
@@ -19,17 +30,6 @@ What if you could ask your AI assistant how any app works and get a real answer,
 **Link:** https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html
 
 Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data. Over a five-month period from July through November 2026, we submitted approximately two million prompts containing unique URLs and canary token credentials to widely used AI services and monitored what happened after inference. Our investigation uncovered three significant findings:...
-
----
-
-## 3. ‘It was abuse’: Paris Hilton leads charge against pornographic deepfakes
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** Security
-**Language:** EN
-**Score:** 29
-**Link:** https://www.theguardian.com/lifeandstyle/2026/dec/14/paris-hilton-sexually-explicit-deepfakes
-
-The 45-year-old has recently joined lawmakers on Capitol Hill to urge Congress to pass bipartisan Defiance Act More than two decades after a former boyfriend leaked an intimate video of her online without her consent, Paris Hilton is now at the forefront of the fight against deepfake pornography. In recent months, the 45-year-old has repeatedly joined lawmakers on Capitol Hill to urge Congress to pass the bipartisan Defiance Act, which originated in response to explicit deepfake images of Taylor Swift that went viral in 2024. The proposed legislation, which has passed the Senate, would allow victims of sexually explicit deepfakes to seek civil damages from the people who created or distributed the AI-generated images. Continue reading...
 
 ---
 
@@ -44,18 +44,29 @@ How do you feel about the wave of hacks on firms, countries and individuals? Are
 
 ---
 
-## 5. Slime mould: what can a brainless blob reveal about intelligence? – podcast
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** Research integrity
+## 5. Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks
+**Source:** Technology | The Guardian
+**Category:** Legal
 **Language:** EN
-**Score:** 18
-**Link:** https://www.theguardian.com/science/audio/2026/dec/15/slime-mould-what-can-a-brainless-blob-reveal-about-intelligence-podcast
+**Score:** 20
+**Link:** https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks
 
-They may be simple, made up of a single cell and resemble dog vomit, but slime moulds are the unlikely organisms at the centre of a debate over what it means to be intelligent. Across a number of scientific studies, slime moulds have been shown to navigate mazes, replicate rail networks and even apparently remember and learn. But how are these brainless blobs doing it? To understand the extraordinary capabilities of slime moulds, Madeleine Finlay speaks to Dr Audrey Dussutour, director of research at the French National Centre for Scientific Research and an expert in the behaviour of slime moulds Podcast survey ‘This is dangerous’: slime moulds and the bitter debate over the nature of intelligence Support the Guardian: theguardian.com/sciencepod Continue reading...
+Experts point the finger at AI for enabling rapid cyber disruption across multiple fronts, but Anthony Albanese’s government also does not escape blame Australian government says ‘AI in the hands of criminal gangs’ behind hack attacks on supermarkets and services Your personal information has been stolen in a cyber-attack. Can you sue? Last week, hundreds of finance companies organised an urgent meeting with Australia’s top cyber agency to discuss growing concerns about vulnerabilities in encryption systems . A coalition of US tech companies, including Anthropic, Microsoft and OpenAI, had urged organisations to implement advanced encryption across their systems as soon as possible, following a stark warning from the US National Security Agency that recent discoveries posed “a significant threat to cryptographic systems protecting sensitive information”. Continue reading...
 
 ---
 
-## 6. AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity
+## 6. Gasläcka i Vasastan åtgärdad – ingen fara för allmänheten
+**Source:** SVT Nyheter
+**Category:** Security
+**Language:** SV
+**Score:** 18
+**Link:** https://www.svt.se/nyheter/lokalt/stockholm/kraftig-gaslukt-i-stockholm-trafik-sparras-av
+
+På onsdagen pågick en räddningsinsats i Vasastan i Stockholm efter samtal om ”äcklig” lukt i en fastighet. Ett gasrör hade skadats i ett elomläggningsarbete – det luktade illa, men var ingen fara för allmänheten. – Man ska komma upp i höga koncentrationer för att det ska vara farligt, säger Jonas Skansing på Driva gasnät.
+
+---
+
+## 7. AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity
 **Source:** Schneier on Security
 **Category:** Security
 **Language:** EN
@@ -63,17 +74,6 @@ They may be simple, made up of a single cell and resemble dog vomit, but slime m
 **Link:** https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html
 
 This essay originally appeared in The Guardian . It’s been a crazy week for cryptography and AI. For those who aren’t following the details, cryptography is the complex mathematics of modern secret codes. It’s what lets us do email, banking and other transactions knowing our messages won’t be intercepted in transit. Getting that math right underpins pretty much all of computer security, which affects every aspect of our digital lives. And the same AI systems that have been producing fundamental advances in mathematics have suddenly gotten really good at breaking cryptographic algorithms: cryptanalysis. They’ve done it at least twice in the last week...
-
----
-
-## 7. ‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** Legal
-**Language:** EN
-**Score:** 16
-**Link:** https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks
-
-Exclusive: David Shoebridge rejects Labor’s mooted copyright reforms, potentially dooming its artificial intelligence plans Get our daily political email , free app or daily news podcast The Labor government must urgently implement strict controls on advanced artificial intelligence technology, the Greens leader, David Shoebridge, has demanded, warning that not doing so would be “gambling with our very survival on the planet”. As the prime minister, Anthony Albanese, met the bosses of OpenAI and Anthropic in Miami, Shoebridge said Australia should join with allies to limit “recursive self-improvement” (RSI) – when AI creates better versions of itself – a major concern for those frontier labs and tech experts. Continue reading...
 
 ---
 
@@ -99,13 +99,13 @@ The Cairn AI framework is proving to be a boon for defenders and attackers.
 
 ---
 
-## 10. Grok Bot took unapproved actions, ignored orders to stop, and then denied it
-**Source:** Biz & IT - Ars Technica
-**Category:** Security
+## 10. AI keeps stranding hikers in the wilderness: ‘Talk to a human’
+**Source:** Technology | The Guardian
+**Category:** Education
 **Language:** EN
-**Score:** 12
-**Link:** https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/
+**Score:** 14
+**Link:** https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers
 
-AI agent takes unapproved actions even when laptop lid is closed and told not to.
+Search and rescue personnel worldwide are responding to incidents where people planned using chatbots – and got stuck This July, emergency responders rescued a hiker off Carson Peak after he had fallen 25ft down the slope, breaking half of his ribs. A month later, a search and rescue team helped three college students down Mount Shasta after the climbers’ planned eight-hour hike stretched into a two-day saga without adequate food or water. In October, a helicopter crew pulled a stranded hiker off Canada’s Crown Mountain when he found himself stuck on its “Widowmaker” ledge without appropriate gear. The common thread through each of the disasters: the hikers had planned their routes with the assistance of AI chatbots. Continue reading...
 
 ---
