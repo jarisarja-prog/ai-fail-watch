@@ -1,4 +1,4 @@
-# AI Fail Watch – 2026-12-17
+# AI Fail Watch – 2026-12-18
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -12,10 +12,10 @@ What if you could ask your AI assistant how any app works and get a real answer,
 ---
 
 ## 2. Four states sue US and Chinese AI giants in demand for safety oversight
-**Source:** AI (artificial intelligence) | The Guardian
+**Source:** Technology | The Guardian
 **Category:** Legal
 **Language:** EN
-**Score:** 40
+**Score:** 36
 **Link:** https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety
 
 States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety, comparing AI to nuclear weapons A group of four US states ⁠sued leading American and Chinese AI ⁠companies on Wednesday, alleging that the danger of their technology is similar to that of nuclear weapons, and asked a federal court to “protect the public” from “risks more profound than perhaps any we have yet faced”. “This is not hyperbole. Defendants are playing Russian roulette with the lives of every resident in each of our states,” the complaint states. Continue reading...
@@ -33,18 +33,7 @@ Tech company’s ‘destructive scanning’ project allegedly aimed to digitise 
 
 ---
 
-## 4. Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks
-**Source:** Technology | The Guardian
-**Category:** Legal
-**Language:** EN
-**Score:** 20
-**Link:** https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks
-
-Experts point the finger at AI for enabling rapid cyber disruption across multiple fronts, but Anthony Albanese’s government also does not escape blame Australian government says ‘AI in the hands of criminal gangs’ behind hack attacks on supermarkets and services Your personal information has been stolen in a cyber-attack. Can you sue? Last week, hundreds of finance companies organised an urgent meeting with Australia’s top cyber agency to discuss growing concerns about vulnerabilities in encryption systems . A coalition of US tech companies, including Anthropic, Microsoft and OpenAI, had urged organisations to implement advanced encryption across their systems as soon as possible, following a stark warning from the US National Security Agency that recent discoveries posed “a significant threat to cryptographic systems protecting sensitive information”. Continue reading...
-
----
-
-## 5. Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal
+## 4. Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal
 **Source:** Technology | The Guardian
 **Category:** Privacy
 **Language:** EN
@@ -55,7 +44,7 @@ Company to allow schools to use a version of Google Search without Gemini after 
 
 ---
 
-## 6. Gasläcka i Vasastan åtgärdad – ingen fara för allmänheten
+## 5. Gasläcka i Vasastan åtgärdad – ingen fara för allmänheten
 **Source:** SVT Nyheter
 **Category:** Security
 **Language:** SV
@@ -66,7 +55,7 @@ På onsdagen pågick en räddningsinsats i Vasastan i Stockholm efter samtal om 
 
 ---
 
-## 7. AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity
+## 6. AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity
 **Source:** Schneier on Security
 **Category:** Security
 **Language:** EN
@@ -77,18 +66,18 @@ This essay originally appeared in The Guardian . It’s been a crazy week for cr
 
 ---
 
-## 8. ‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language
+## 7. UK immigration used child refugees’ images without consent to test AI age verification
 **Source:** AI (artificial intelligence) | The Guardian
-**Category:** Hallucination
+**Category:** General
 **Language:** EN
-**Score:** 17
-**Link:** https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language
+**Score:** 15
+**Link:** https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification
 
-Team behind 100 new AI-related signs hope they will give deaf people greater ability to discuss the technology “Deepfake”, “AI slop” and “machine learning” have been added as terms to British Sign Language, which has been updated with 100 new AI-related words and phrases. Previously, users of BSL had to fingerspell these terms, letter by letter. A group of deaf teachers, sign linguists and computer experts, supported by the Royal Society and the University of Edinburgh, has now developed the signs. Continue reading...
+Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups say The British government used images of children without consent to test AI technology designed to verify the ages of asylum seekers, according to an official response to concerns about the “ racist bias ” in its “flawed” system. The Home Office said 2.5m images from its internal immigration IT systems were taken “from across different demographics” for the tests. Continue reading...
 
 ---
 
-## 9. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
+## 8. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
 **Source:** Biz & IT - Ars Technica
 **Category:** Security
 **Language:** EN
@@ -99,7 +88,7 @@ New algorithm is wildly impractical. Here's why it matters anyway.
 
 ---
 
-## 10. Amazon says hackers' AI agents found and exploited 0-day with little human input
+## 9. Amazon says hackers' AI agents found and exploited 0-day with little human input
 **Source:** Biz & IT - Ars Technica
 **Category:** Security
 **Language:** EN
@@ -107,5 +96,16 @@ New algorithm is wildly impractical. Here's why it matters anyway.
 **Link:** https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
 
 The Cairn AI framework is proving to be a boon for defenders and attackers.
+
+---
+
+## 10. AI keeps stranding hikers in the wilderness: ‘Talk to a human’
+**Source:** Technology | The Guardian
+**Category:** Education
+**Language:** EN
+**Score:** 14
+**Link:** https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers
+
+Search and rescue personnel worldwide are responding to incidents where people planned using chatbots – and got stuck This July, emergency responders rescued a hiker off Carson Peak after he had fallen 25ft down the slope, breaking half of his ribs. A month later, a search and rescue team helped three college students down Mount Shasta after the climbers’ planned eight-hour hike stretched into a two-day saga without adequate food or water. In October, a helicopter crew pulled a stranded hiker off Canada’s Crown Mountain when he found himself stuck on its “Widowmaker” ledge without appropriate gear. The common thread through each of the disasters: the hikers had planned their routes with the assistance of AI chatbots. Continue reading...
 
 ---
