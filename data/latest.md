@@ -1,4 +1,4 @@
-# AI Fail Watch – 2026-12-18
+# AI Fail Watch – 2026-12-19
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -11,18 +11,7 @@ What if you could ask your AI assistant how any app works and get a real answer,
 
 ---
 
-## 2. Four states sue US and Chinese AI giants in demand for safety oversight
-**Source:** Technology | The Guardian
-**Category:** Legal
-**Language:** EN
-**Score:** 36
-**Link:** https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety
-
-States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety, comparing AI to nuclear weapons A group of four US states ⁠sued leading American and Chinese AI ⁠companies on Wednesday, alleging that the danger of their technology is similar to that of nuclear weapons, and asked a federal court to “protect the public” from “risks more profound than perhaps any we have yet faced”. “This is not hyperbole. Defendants are playing Russian roulette with the lives of every resident in each of our states,” the complaint states. Continue reading...
-
----
-
-## 3. Meta planned to scan and destroy books to train AI systems, documents show
+## 2. Meta planned to scan and destroy books to train AI systems, documents show
 **Source:** Technology | The Guardian
 **Category:** Legal
 **Language:** EN
@@ -33,7 +22,7 @@ Tech company’s ‘destructive scanning’ project allegedly aimed to digitise 
 
 ---
 
-## 4. Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal
+## 3. Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal
 **Source:** Technology | The Guardian
 **Category:** Privacy
 **Language:** EN
@@ -44,29 +33,18 @@ Company to allow schools to use a version of Google Search without Gemini after 
 
 ---
 
-## 5. Gasläcka i Vasastan åtgärdad – ingen fara för allmänheten
-**Source:** SVT Nyheter
-**Category:** Security
-**Language:** SV
-**Score:** 18
-**Link:** https://www.svt.se/nyheter/lokalt/stockholm/kraftig-gaslukt-i-stockholm-trafik-sparras-av
-
-På onsdagen pågick en räddningsinsats i Vasastan i Stockholm efter samtal om ”äcklig” lukt i en fastighet. Ett gasrör hade skadats i ett elomläggningsarbete – det luktade illa, men var ingen fara för allmänheten. – Man ska komma upp i höga koncentrationer för att det ska vara farligt, säger Jonas Skansing på Driva gasnät.
-
----
-
-## 6. AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity
-**Source:** Schneier on Security
-**Category:** Security
+## 4. Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** Research integrity
 **Language:** EN
-**Score:** 18
-**Link:** https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html
+**Score:** 17
+**Link:** https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown
 
-This essay originally appeared in The Guardian . It’s been a crazy week for cryptography and AI. For those who aren’t following the details, cryptography is the complex mathematics of modern secret codes. It’s what lets us do email, banking and other transactions knowing our messages won’t be intercepted in transit. Getting that math right underpins pretty much all of computer security, which affects every aspect of our digital lives. And the same AI systems that have been producing fundamental advances in mathematics have suddenly gotten really good at breaking cryptographic algorithms: cryptanalysis. They’ve done it at least twice in the last week...
+Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind. We must slow AI development – now A leading researcher in Google’s elite artificial intelligence division has resigned with a warning that the industry could trigger an “AI Chernobyl”. Neel Nanda said he believed the artificial intelligence industry was advancing too fast and risked losing the ability to monitor how AI models operate. Continue reading...
 
 ---
 
-## 7. UK immigration used child refugees’ images without consent to test AI age verification
+## 5. UK immigration used child refugees’ images without consent to test AI age verification
 **Source:** AI (artificial intelligence) | The Guardian
 **Category:** General
 **Language:** EN
@@ -77,7 +55,7 @@ Home Office’s biased AI technology misidentifies hundreds of minor asylum seek
 
 ---
 
-## 8. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
+## 6. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
 **Source:** Biz & IT - Ars Technica
 **Category:** Security
 **Language:** EN
@@ -88,7 +66,7 @@ New algorithm is wildly impractical. Here's why it matters anyway.
 
 ---
 
-## 9. Amazon says hackers' AI agents found and exploited 0-day with little human input
+## 7. Amazon says hackers' AI agents found and exploited 0-day with little human input
 **Source:** Biz & IT - Ars Technica
 **Category:** Security
 **Language:** EN
@@ -99,7 +77,7 @@ The Cairn AI framework is proving to be a boon for defenders and attackers.
 
 ---
 
-## 10. AI keeps stranding hikers in the wilderness: ‘Talk to a human’
+## 8. AI keeps stranding hikers in the wilderness: ‘Talk to a human’
 **Source:** Technology | The Guardian
 **Category:** Education
 **Language:** EN
@@ -107,5 +85,16 @@ The Cairn AI framework is proving to be a boon for defenders and attackers.
 **Link:** https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers
 
 Search and rescue personnel worldwide are responding to incidents where people planned using chatbots – and got stuck This July, emergency responders rescued a hiker off Carson Peak after he had fallen 25ft down the slope, breaking half of his ribs. A month later, a search and rescue team helped three college students down Mount Shasta after the climbers’ planned eight-hour hike stretched into a two-day saga without adequate food or water. In October, a helicopter crew pulled a stranded hiker off Canada’s Crown Mountain when he found himself stuck on its “Widowmaker” ledge without appropriate gear. The common thread through each of the disasters: the hikers had planned their routes with the assistance of AI chatbots. Continue reading...
+
+---
+
+## 9. Grok Bot took unapproved actions, ignored orders to stop, and then denied it
+**Source:** Biz & IT - Ars Technica
+**Category:** Security
+**Language:** EN
+**Score:** 12
+**Link:** https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/
+
+AI agent takes unapproved actions even when laptop lid is closed and told not to.
 
 ---
