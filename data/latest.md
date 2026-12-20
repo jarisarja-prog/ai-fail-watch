@@ -1,4 +1,4 @@
-# AI Fail Watch – 2026-12-19
+# AI Fail Watch – 2026-12-20
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -11,30 +11,19 @@ What if you could ask your AI assistant how any app works and get a real answer,
 
 ---
 
-## 2. Meta planned to scan and destroy books to train AI systems, documents show
-**Source:** Technology | The Guardian
-**Category:** Legal
-**Language:** EN
-**Score:** 22
-**Link:** https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show
-
-Tech company’s ‘destructive scanning’ project allegedly aimed to digitise as many as 20m books Meta drew up plans to strip millions of printed books of their spines and scan them to train its artificial intelligence systems, according to documents unsealed in a lawsuit brought against the company by authors and publishers. Under the project, codenamed Project Vellum, the company allegedly set out to buy and digitise as many as 20m books. The physical copies were set to be destroyed in a process known as “destructive scanning”, in which a book’s spine is cut off so its pages can be fed through a scanner. Continue reading...
-
----
-
-## 3. Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal
-**Source:** Technology | The Guardian
-**Category:** Privacy
-**Language:** EN
-**Score:** 18
-**Link:** https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools
-
-Company to allow schools to use a version of Google Search without Gemini after accusations it forced AI on students Google has agreed to pay $1bn to settle claims brought by the US’s main trade regulator, which accused the company of violating laws protecting children’s privacy with its products meant for schools. As part of the agreement with the US Federal Trade Commission, the tech company agreed to allow US schools to use a version of Google Search that does not include generative artificial intelligence. Continue reading...
-
----
-
-## 4. Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown
+## 2. Slide two hands across the face: how experts create AI-related signs for BSL
 **Source:** AI (artificial intelligence) | The Guardian
+**Category:** Hallucination
+**Language:** EN
+**Score:** 26
+**Link:** https://www.theguardian.com/society/2026/dec/20/slide-two-hands-across-the-face-how-experts-create-ai-related-signs-for-bsl
+
+A team of 46 deaf scientists, educators and linguists share their process for adding 100 new terms, which included AI slop, chatbot and deepfake Inventing new signs for British Sign Language users is no easy feat, especially when you’re trying to capture fast-moving concepts such as AI slop, chatbot and machine learning. For the BSL Glossary Project, a team of 46 deaf scientists, educators and sign linguists who this week added 100 new AI-related signs to the language , it’s a practised art form. Continue reading...
+
+---
+
+## 3. Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown
+**Source:** Technology | The Guardian
 **Category:** Research integrity
 **Language:** EN
 **Score:** 17
@@ -44,7 +33,29 @@ Exclusive: Neel Nanda believes industry is advancing too fast and risks losing a
 
 ---
 
-## 5. UK immigration used child refugees’ images without consent to test AI age verification
+## 4. ‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** General
+**Language:** EN
+**Score:** 15
+**Link:** https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams
+
+Tech is making it easier than ever for fraudsters to impersonate people, but there are ways to protect yourself Your sister calls and says her bank card has been stolen and she needs to borrow some money. It seems out of character but she sounds desperate and of course you want to help. But before you arrange to transfer the cash, you ask for your family’s safe word. At that point the phone line goes dead. Continue reading...
+
+---
+
+## 5. ‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’
+**Source:** Technology | The Guardian
+**Category:** Security
+**Language:** EN
+**Score:** 15
+**Link:** https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out
+
+Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say A wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, according to professionals, with one industry executive warning of a “very rough year” ahead for companies and organisations. Cybersecurity companies specialising in helping organisations deal with hacks are reporting a dramatic rise in incidents due to the emergence of AI systems that can direct autonomous attacks. One such product, Artex, deploys systems that carry out tasks without human intervention, and is wreaking havoc with scores of organisations. Continue reading...
+
+---
+
+## 6. UK immigration used child refugees’ images without consent to test AI age verification
 **Source:** AI (artificial intelligence) | The Guardian
 **Category:** General
 **Language:** EN
@@ -55,7 +66,7 @@ Home Office’s biased AI technology misidentifies hundreds of minor asylum seek
 
 ---
 
-## 6. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
+## 7. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
 **Source:** Biz & IT - Ars Technica
 **Category:** Security
 **Language:** EN
@@ -66,7 +77,7 @@ New algorithm is wildly impractical. Here's why it matters anyway.
 
 ---
 
-## 7. Amazon says hackers' AI agents found and exploited 0-day with little human input
+## 8. Amazon says hackers' AI agents found and exploited 0-day with little human input
 **Source:** Biz & IT - Ars Technica
 **Category:** Security
 **Language:** EN
@@ -77,7 +88,7 @@ The Cairn AI framework is proving to be a boon for defenders and attackers.
 
 ---
 
-## 8. AI keeps stranding hikers in the wilderness: ‘Talk to a human’
+## 9. AI keeps stranding hikers in the wilderness: ‘Talk to a human’
 **Source:** Technology | The Guardian
 **Category:** Education
 **Language:** EN
@@ -88,13 +99,13 @@ Search and rescue personnel worldwide are responding to incidents where people p
 
 ---
 
-## 9. Grok Bot took unapproved actions, ignored orders to stop, and then denied it
-**Source:** Biz & IT - Ars Technica
+## 10. Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor
+**Source:** AI (artificial intelligence) | The Guardian
 **Category:** Security
 **Language:** EN
-**Score:** 12
-**Link:** https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/
+**Score:** 13
+**Link:** https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse
 
-AI agent takes unapproved actions even when laptop lid is closed and told not to.
+With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As December rolls on, the arrival each day of the now-familiar “we are informing you we have been the victim of a cyber-attack and your information was compromised” email from seemingly every retailer we’ve ever bought something from has some comparing it to an advent calendar but for hackers. It could just be the start. Continue reading...
 
 ---
