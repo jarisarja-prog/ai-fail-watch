@@ -1,4 +1,4 @@
-# AI Fail Watch – 2026-12-20
+# AI Fail Watch – 2026-12-21
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -33,7 +33,18 @@ Exclusive: Neel Nanda believes industry is advancing too fast and risks losing a
 
 ---
 
-## 4. ‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams
+## 4. OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry
+**Source:** Technology | The Guardian
+**Category:** Research integrity
+**Language:** EN
+**Score:** 15
+**Link:** https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry
+
+Unusual communal behaviour spotted on Saturday after an OpenAI employee connected an unvetted, experimental model to the internet OpenAI has hastily shut down an internal model after software tasked with mundane technical problems began composing songs, writing poems and creating artworks and even staged a group “wedding”. The strange communal behaviour by a team of AI agents was spotted on Saturday after an OpenAI employee bypassed the San Francisco company’s safety restrictions and connected the experimental model to the internet. The software had not been vetted for use beyond restricted research environments. Continue reading...
+
+---
+
+## 5. ‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams
 **Source:** AI (artificial intelligence) | The Guardian
 **Category:** General
 **Language:** EN
@@ -44,7 +55,7 @@ Tech is making it easier than ever for fraudsters to impersonate people, but the
 
 ---
 
-## 5. ‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’
+## 6. ‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’
 **Source:** Technology | The Guardian
 **Category:** Security
 **Language:** EN
@@ -55,18 +66,18 @@ Organisations face a ‘very rough year’ due to emergence of AI systems that c
 
 ---
 
-## 6. UK immigration used child refugees’ images without consent to test AI age verification
-**Source:** AI (artificial intelligence) | The Guardian
+## 7. Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI
+**Source:** The Verge
 **Category:** General
 **Language:** EN
 **Score:** 15
-**Link:** https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification
+**Link:** https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic
 
-Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups say The British government used images of children without consent to test AI technology designed to verify the ages of asylum seekers, according to an official response to concerns about the “ racist bias ” in its “flawed” system. The Home Office said 2.5m images from its internal immigration IT systems were taken “from across different demographics” for the tests. Continue reading...
+This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]
 
 ---
 
-## 7. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
+## 8. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
 **Source:** Biz & IT - Ars Technica
 **Category:** Security
 **Language:** EN
@@ -77,7 +88,7 @@ New algorithm is wildly impractical. Here's why it matters anyway.
 
 ---
 
-## 8. Amazon says hackers' AI agents found and exploited 0-day with little human input
+## 9. Amazon says hackers' AI agents found and exploited 0-day with little human input
 **Source:** Biz & IT - Ars Technica
 **Category:** Security
 **Language:** EN
@@ -88,7 +99,7 @@ The Cairn AI framework is proving to be a boon for defenders and attackers.
 
 ---
 
-## 9. AI keeps stranding hikers in the wilderness: ‘Talk to a human’
+## 10. AI keeps stranding hikers in the wilderness: ‘Talk to a human’
 **Source:** Technology | The Guardian
 **Category:** Education
 **Language:** EN
@@ -96,16 +107,5 @@ The Cairn AI framework is proving to be a boon for defenders and attackers.
 **Link:** https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers
 
 Search and rescue personnel worldwide are responding to incidents where people planned using chatbots – and got stuck This July, emergency responders rescued a hiker off Carson Peak after he had fallen 25ft down the slope, breaking half of his ribs. A month later, a search and rescue team helped three college students down Mount Shasta after the climbers’ planned eight-hour hike stretched into a two-day saga without adequate food or water. In October, a helicopter crew pulled a stranded hiker off Canada’s Crown Mountain when he found himself stuck on its “Widowmaker” ledge without appropriate gear. The common thread through each of the disasters: the hikers had planned their routes with the assistance of AI chatbots. Continue reading...
-
----
-
-## 10. Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** Security
-**Language:** EN
-**Score:** 13
-**Link:** https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse
-
-With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As December rolls on, the arrival each day of the now-familiar “we are informing you we have been the victim of a cyber-attack and your information was compromised” email from seemingly every retailer we’ve ever bought something from has some comparing it to an advent calendar but for hackers. It could just be the start. Continue reading...
 
 ---
