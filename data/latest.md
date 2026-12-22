@@ -1,4 +1,4 @@
-# AI Fail Watch – 2026-12-21
+# AI Fail Watch – 2026-12-22
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -22,7 +22,29 @@ A team of 46 deaf scientists, educators and linguists share their process for ad
 
 ---
 
-## 3. Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown
+## 3. ‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** Legal
+**Language:** EN
+**Score:** 22
+**Link:** https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai
+
+Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias Habib took his own life. The youngest of five siblings living in Rabieh near Beirut, Lebanon, Mathias’s family and friends say they were floored by the actions of the teenager they knew as academic, creative and outgoing. Continue reading...
+
+---
+
+## 4. US House unanimously passes export-control bill in emphatic rebuke to Trump
+**Source:** Technology | The Guardian
+**Category:** Legal
+**Language:** EN
+**Score:** 20
+**Link:** https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips
+
+Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence technology in a move fueled by the backlash to the recent Nvidia scandal. The House of Representatives unanimously passed the Export Controls Modernization Act a day after it secured unanimous passage in the Senate , even as some analysts warned that it could usher in a new era of tensions between Washington and Beijing. Continue reading...
+
+---
+
+## 5. Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown
 **Source:** Technology | The Guardian
 **Category:** Research integrity
 **Language:** EN
@@ -33,7 +55,29 @@ Exclusive: Neel Nanda believes industry is advancing too fast and risks losing a
 
 ---
 
-## 4. OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry
+## 6. White House AI task force reportedly says US will enforce existing laws to protect Americans - live
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** General
+**Language:** EN
+**Score:** 16
+**Link:** https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates
+
+Memo acknowledges broad risks posed by AI yet underscores Trump’s belief that excessive regulation would hinder its potential military and financial upsides, the AP reports Sign up for the Breaking News US email The incoming chair of ⁠the ⁠Senate armed ​services committee, Jack ⁠Reed , has summoned ​defense ‌secretary ‌ Pete Hegseth ‌to testify before the committee in January over his ‌handling of the war against Iran . Reed sent a ⁠letter to ​Hegseth on Monday summoning him ​to ​testify on ​12 January , according to the New York Times (paywall) . In the letter, Reed reportedly said that he expected Hegseth to explain the Pentagon’s conduct in the conflict that Donald Trump launched with Israel on 28 February, as well as “the changing strategic rationales for the war, metrics for successfully reaching those strategic objectives and a means to bring the war to a conclusion.” Continue reading...
+
+---
+
+## 7. US hospitals are pushing AI. Nurses say it makes everything worse
+**Source:** Technology | The Guardian
+**Category:** Privacy
+**Language:** EN
+**Score:** 15
+**Link:** https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns
+
+Software that promised to streamline has delivered confusion, pressure and privacy concerns When a hospital in Fort Walton, Florida, introduced a new AI tool to set schedules for nurses, it wreaked havoc. The tool assigned nurses to cover up to 15 patients and work as many as six 12-hour days in a row. Continue reading...
+
+---
+
+## 8. OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry
 **Source:** Technology | The Guardian
 **Category:** Research integrity
 **Language:** EN
@@ -44,18 +88,7 @@ Unusual communal behaviour spotted on Saturday after an OpenAI employee connecte
 
 ---
 
-## 5. ‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** General
-**Language:** EN
-**Score:** 15
-**Link:** https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams
-
-Tech is making it easier than ever for fraudsters to impersonate people, but there are ways to protect yourself Your sister calls and says her bank card has been stolen and she needs to borrow some money. It seems out of character but she sounds desperate and of course you want to help. But before you arrange to transfer the cash, you ask for your family’s safe word. At that point the phone line goes dead. Continue reading...
-
----
-
-## 6. ‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’
+## 9. ‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’
 **Source:** Technology | The Guardian
 **Category:** Security
 **Language:** EN
@@ -66,18 +99,7 @@ Organisations face a ‘very rough year’ due to emergence of AI systems that c
 
 ---
 
-## 7. Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI
-**Source:** The Verge
-**Category:** General
-**Language:** EN
-**Score:** 15
-**Link:** https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic
-
-This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]
-
----
-
-## 8. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
+## 10. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
 **Source:** Biz & IT - Ars Technica
 **Category:** Security
 **Language:** EN
@@ -85,27 +107,5 @@ This interview has been lightly edited by length and clarity. Greg Ott: Hello, a
 **Link:** https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/
 
 New algorithm is wildly impractical. Here's why it matters anyway.
-
----
-
-## 9. Amazon says hackers' AI agents found and exploited 0-day with little human input
-**Source:** Biz & IT - Ars Technica
-**Category:** Security
-**Language:** EN
-**Score:** 14
-**Link:** https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
-
-The Cairn AI framework is proving to be a boon for defenders and attackers.
-
----
-
-## 10. AI keeps stranding hikers in the wilderness: ‘Talk to a human’
-**Source:** Technology | The Guardian
-**Category:** Education
-**Language:** EN
-**Score:** 14
-**Link:** https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers
-
-Search and rescue personnel worldwide are responding to incidents where people planned using chatbots – and got stuck This July, emergency responders rescued a hiker off Carson Peak after he had fallen 25ft down the slope, breaking half of his ribs. A month later, a search and rescue team helped three college students down Mount Shasta after the climbers’ planned eight-hour hike stretched into a two-day saga without adequate food or water. In October, a helicopter crew pulled a stranded hiker off Canada’s Crown Mountain when he found himself stuck on its “Widowmaker” ledge without appropriate gear. The common thread through each of the disasters: the hikers had planned their routes with the assistance of AI chatbots. Continue reading...
 
 ---
