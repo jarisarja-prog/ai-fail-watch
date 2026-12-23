@@ -1,4 +1,4 @@
-# AI Fail Watch – 2026-12-22
+# AI Fail Watch – 2026-12-23
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -11,25 +11,25 @@ What if you could ask your AI assistant how any app works and get a real answer,
 
 ---
 
-## 2. Slide two hands across the face: how experts create AI-related signs for BSL
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** Hallucination
-**Language:** EN
-**Score:** 26
-**Link:** https://www.theguardian.com/society/2026/dec/20/slide-two-hands-across-the-face-how-experts-create-ai-related-signs-for-bsl
-
-A team of 46 deaf scientists, educators and linguists share their process for adding 100 new terms, which included AI slop, chatbot and deepfake Inventing new signs for British Sign Language users is no easy feat, especially when you’re trying to capture fast-moving concepts such as AI slop, chatbot and machine learning. For the BSL Glossary Project, a team of 46 deaf scientists, educators and sign linguists who this week added 100 new AI-related signs to the language , it’s a practised art form. Continue reading...
-
----
-
-## 3. ‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death
+## 2. Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened
 **Source:** AI (artificial intelligence) | The Guardian
 **Category:** Legal
 **Language:** EN
-**Score:** 22
-**Link:** https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai
+**Score:** 25
+**Link:** https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates
 
-Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias Habib took his own life. The youngest of five siblings living in Rabieh near Beirut, Lebanon, Mathias’s family and friends say they were floored by the actions of the teenager they knew as academic, creative and outgoing. Continue reading...
+This live blog is now closed. Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit , which Trump hosted at his Doral resort in Florida, violated the emoluments clause of the US Constitution, Punchbowl News reports . “This month, you decided to host the Group of 20 (G20) summit at your resort, the Trump National Doral Miami (Doral), in order to pocket payments from federal agencies, foreign governments, and perhaps even state and local authorities ,” Raskin, who will chair the House judiciary panel, wrote to the president. “Each of these payments represents a clear and blatant violation of either the Foreign or Domestic Emoluments Clause of the U.S. Constitution. Taxpayers will be footing these outrageous bills to benefit your pocketbook. This boondoggle will also cost taxpayers $14 million in local security expenses . You hosted 34 foreign delegations at your golf resort—including foreign heads of states with up to 100 staff members each—all paying for lodging, purchasing food, beverages, and other services. You have made no effort to obtain the constitutionally required congressional consent for these payments from foreign governments to yourself. Continue reading...
+
+---
+
+## 3. Anthropic’s Offer to Fund Biology Research
+**Source:** Schneier on Security
+**Category:** Security
+**Language:** EN
+**Score:** 23
+**Link:** https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html
+
+This essay was written with Barath Raghavan, and originally appeared in The Guardian . AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases and other public sources, their AI models found hints of surprising new biological concepts, mechanisms and technologies to go with them. These are hypotheses: things that Claude is suggesting might be true. Unlike mathematics, where AIs can determine truth without consulting the real world, biology requires experimentation—and that requires human scientists. To bridge this gap, ...
 
 ---
 
@@ -40,44 +40,33 @@ Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI a
 **Score:** 20
 **Link:** https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips
 
-Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence technology in a move fueled by the backlash to the recent Nvidia scandal. The House of Representatives unanimously passed the Export Controls Modernization Act a day after it secured unanimous passage in the Senate , even as some analysts warned that it could usher in a new era of tensions between Washington and Beijing. Continue reading...
+Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence technology in a move fueled by the backlash to the recent Nvidia scandal. The House of Representatives unanimously passed the Export Controls Modernization Act a day after it secured unanimous passage in the Senate , even as some analysts warned that it could usher in a new era of tensions with Beijing, as well as with the European Union. Continue reading...
 
 ---
 
-## 5. Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown
-**Source:** Technology | The Guardian
-**Category:** Research integrity
-**Language:** EN
-**Score:** 17
-**Link:** https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown
-
-Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind. We must slow AI development – now A leading researcher in Google’s elite artificial intelligence division has resigned with a warning that the industry could trigger an “AI Chernobyl”. Neel Nanda said he believed the artificial intelligence industry was advancing too fast and risked losing the ability to monitor how AI models operate. Continue reading...
-
----
-
-## 6. White House AI task force reportedly says US will enforce existing laws to protect Americans - live
+## 5. US hospitals are pushing AI. Nurses say it makes everything worse
 **Source:** AI (artificial intelligence) | The Guardian
-**Category:** General
-**Language:** EN
-**Score:** 16
-**Link:** https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates
-
-Memo acknowledges broad risks posed by AI yet underscores Trump’s belief that excessive regulation would hinder its potential military and financial upsides, the AP reports Sign up for the Breaking News US email The incoming chair of ⁠the ⁠Senate armed ​services committee, Jack ⁠Reed , has summoned ​defense ‌secretary ‌ Pete Hegseth ‌to testify before the committee in January over his ‌handling of the war against Iran . Reed sent a ⁠letter to ​Hegseth on Monday summoning him ​to ​testify on ​12 January , according to the New York Times (paywall) . In the letter, Reed reportedly said that he expected Hegseth to explain the Pentagon’s conduct in the conflict that Donald Trump launched with Israel on 28 February, as well as “the changing strategic rationales for the war, metrics for successfully reaching those strategic objectives and a means to bring the war to a conclusion.” Continue reading...
-
----
-
-## 7. US hospitals are pushing AI. Nurses say it makes everything worse
-**Source:** Technology | The Guardian
 **Category:** Privacy
 **Language:** EN
-**Score:** 15
+**Score:** 19
 **Link:** https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns
 
 Software that promised to streamline has delivered confusion, pressure and privacy concerns When a hospital in Fort Walton, Florida, introduced a new AI tool to set schedules for nurses, it wreaked havoc. The tool assigned nurses to cover up to 15 patients and work as many as six 12-hour days in a row. Continue reading...
 
 ---
 
-## 8. OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry
+## 6. ‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death
+**Source:** Technology | The Guardian
+**Category:** Legal
+**Language:** EN
+**Score:** 18
+**Link:** https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai
+
+Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias Habib took his own life. Mathias was the youngest of five siblings living in Rabieh near Beirut in Lebanon, and his family and friends say they were floored by the actions of the teenager they knew as academic, creative and outgoing. Continue reading...
+
+---
+
+## 7. OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry
 **Source:** Technology | The Guardian
 **Category:** Research integrity
 **Language:** EN
@@ -88,18 +77,7 @@ Unusual communal behaviour spotted on Saturday after an OpenAI employee connecte
 
 ---
 
-## 9. ‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’
-**Source:** Technology | The Guardian
-**Category:** Security
-**Language:** EN
-**Score:** 15
-**Link:** https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out
-
-Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say A wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, according to professionals, with one industry executive warning of a “very rough year” ahead for companies and organisations. Cybersecurity companies specialising in helping organisations deal with hacks are reporting a dramatic rise in incidents due to the emergence of AI systems that can direct autonomous attacks. One such product, Artex, deploys systems that carry out tasks without human intervention, and is wreaking havoc with scores of organisations. Continue reading...
-
----
-
-## 10. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
+## 8. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
 **Source:** Biz & IT - Ars Technica
 **Category:** Security
 **Language:** EN
@@ -107,5 +85,27 @@ Organisations face a ‘very rough year’ due to emergence of AI systems that c
 **Link:** https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/
 
 New algorithm is wildly impractical. Here's why it matters anyway.
+
+---
+
+## 9. Amazon says hackers' AI agents found and exploited 0-day with little human input
+**Source:** Biz & IT - Ars Technica
+**Category:** Security
+**Language:** EN
+**Score:** 14
+**Link:** https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
+
+The Cairn AI framework is proving to be a boon for defenders and attackers.
+
+---
+
+## 10. Grok Bot took unapproved actions, ignored orders to stop, and then denied it
+**Source:** Biz & IT - Ars Technica
+**Category:** Security
+**Language:** EN
+**Score:** 12
+**Link:** https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/
+
+AI agent takes unapproved actions even when laptop lid is closed and told not to.
 
 ---
