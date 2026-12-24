@@ -1,4 +1,4 @@
-# AI Fail Watch – 2026-12-23
+# AI Fail Watch – 2026-12-24
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -11,7 +11,18 @@ What if you could ask your AI assistant how any app works and get a real answer,
 
 ---
 
-## 2. Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened
+## 2. Anthropic’s 222 Cryptography Research Results
+**Source:** Schneier on Security
+**Category:** Security
+**Language:** EN
+**Score:** 27
+**Link:** https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html
+
+Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in this repository check out cleanly. What breaks down here is the gap between volume-driven headlines and engineering reality. In the theoretical notes, “public-key encryption from symmetric cryptography” repeatedly turns out to mean unrunnable constructions with 2^2^2^2^42,000-bit keys built on broken MACs or universe-wide toy ciphers. In the applied notes that touch NIST standards and shipping Rust code, the same Lean badges sit over quantum reductions slower than brute force (000007), quantum password proofs that collapse after 80,700 logins (000005), modified NIST finalists that assume away their own unforgeability (000006), constant-time proofs that leak decrypted ML-KEM secrets on Apple M2 silicon (000003), and an 88-standard specification library with an estimated 80 to 170 undocumented omissions (000014)...
+
+---
+
+## 3. Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened
 **Source:** AI (artificial intelligence) | The Guardian
 **Category:** Legal
 **Language:** EN
@@ -22,7 +33,7 @@ This live blog is now closed. Trump says ‘no immediate plan’ for Iran action
 
 ---
 
-## 3. Anthropic’s Offer to Fund Biology Research
+## 4. Anthropic’s Offer to Fund Biology Research
 **Source:** Schneier on Security
 **Category:** Security
 **Language:** EN
@@ -33,7 +44,18 @@ This essay was written with Barath Raghavan, and originally appeared in The Guar
 
 ---
 
-## 4. US House unanimously passes export-control bill in emphatic rebuke to Trump
+## 5. ‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** Legal
+**Language:** EN
+**Score:** 22
+**Link:** https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai
+
+Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias Habib took his own life. Mathias was the youngest of five siblings living in Rabieh near Beirut in Lebanon, and his family and friends say they were floored by the actions of the teenager they knew as academic, creative and outgoing. Continue reading...
+
+---
+
+## 6. US House unanimously passes export-control bill in emphatic rebuke to Trump
 **Source:** Technology | The Guardian
 **Category:** Legal
 **Language:** EN
@@ -41,28 +63,6 @@ This essay was written with Barath Raghavan, and originally appeared in The Guar
 **Link:** https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips
 
 Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence technology in a move fueled by the backlash to the recent Nvidia scandal. The House of Representatives unanimously passed the Export Controls Modernization Act a day after it secured unanimous passage in the Senate , even as some analysts warned that it could usher in a new era of tensions with Beijing, as well as with the European Union. Continue reading...
-
----
-
-## 5. US hospitals are pushing AI. Nurses say it makes everything worse
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** Privacy
-**Language:** EN
-**Score:** 19
-**Link:** https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns
-
-Software that promised to streamline has delivered confusion, pressure and privacy concerns When a hospital in Fort Walton, Florida, introduced a new AI tool to set schedules for nurses, it wreaked havoc. The tool assigned nurses to cover up to 15 patients and work as many as six 12-hour days in a row. Continue reading...
-
----
-
-## 6. ‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death
-**Source:** Technology | The Guardian
-**Category:** Legal
-**Language:** EN
-**Score:** 18
-**Link:** https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai
-
-Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias Habib took his own life. Mathias was the youngest of five siblings living in Rabieh near Beirut in Lebanon, and his family and friends say they were floored by the actions of the teenager they knew as academic, creative and outgoing. Continue reading...
 
 ---
 
@@ -99,13 +99,13 @@ The Cairn AI framework is proving to be a boon for defenders and attackers.
 
 ---
 
-## 10. Grok Bot took unapproved actions, ignored orders to stop, and then denied it
-**Source:** Biz & IT - Ars Technica
+## 10. Cancelled Nvidia orders spark glut in secondhand AI chip market
+**Source:** Technology | The Guardian
 **Category:** Security
 **Language:** EN
-**Score:** 12
-**Link:** https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/
+**Score:** 14
+**Link:** https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market
 
-AI agent takes unapproved actions even when laptop lid is closed and told not to.
+‘Supply shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spy Cancelled orders for computer chips made by Nvidia have led to a glut of secondhand GPUs, or artificial intelligence chips, a product that has become the lifeblood of the AI economy. The admission by the CEO of Nvidia, Jensen Huang, that he had an affair with an alleged Chinese spy resulted in the US’s Bureau of Industry and Security putting new export controls in force , designed to stop Chinese companies from accessing or buying the latest Nvidia chips. Continue reading...
 
 ---
