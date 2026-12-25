@@ -1,4 +1,4 @@
-# AI Fail Watch – 2026-12-24
+# AI Fail Watch – 2026-12-25
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -11,7 +11,18 @@ What if you could ask your AI assistant how any app works and get a real answer,
 
 ---
 
-## 2. Anthropic’s 222 Cryptography Research Results
+## 2. Fear among doctors after AI found to abandon medical advice as patients push back
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** Research integrity
+**Language:** EN
+**Score:** 40
+**Link:** https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients
+
+Tests using several AI models found most provided safe advice when first prompted, but reverted to unsafe positions if users resisted Doctors have raised concerns over AI chatbots after research showed the models underpinning them can abandon sound medical advice, even in life-threatening situations, when patients push back on the responses. Tests on more than a dozen AI models from OpenAI, Anthropic, Google and others found most provided safe medical advice when first prompted, but backtracked to more dangerous positions if users resisted the recommendations as conversations went on. Continue reading...
+
+---
+
+## 3. Anthropic’s 222 Cryptography Research Results
 **Source:** Schneier on Security
 **Category:** Security
 **Language:** EN
@@ -19,17 +30,6 @@ What if you could ask your AI assistant how any app works and get a real answer,
 **Link:** https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html
 
 Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in this repository check out cleanly. What breaks down here is the gap between volume-driven headlines and engineering reality. In the theoretical notes, “public-key encryption from symmetric cryptography” repeatedly turns out to mean unrunnable constructions with 2^2^2^2^42,000-bit keys built on broken MACs or universe-wide toy ciphers. In the applied notes that touch NIST standards and shipping Rust code, the same Lean badges sit over quantum reductions slower than brute force (000007), quantum password proofs that collapse after 80,700 logins (000005), modified NIST finalists that assume away their own unforgeability (000006), constant-time proofs that leak decrypted ML-KEM secrets on Apple M2 silicon (000003), and an 88-standard specification library with an estimated 80 to 170 undocumented omissions (000014)...
-
----
-
-## 3. Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** Legal
-**Language:** EN
-**Score:** 25
-**Link:** https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates
-
-This live blog is now closed. Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit , which Trump hosted at his Doral resort in Florida, violated the emoluments clause of the US Constitution, Punchbowl News reports . “This month, you decided to host the Group of 20 (G20) summit at your resort, the Trump National Doral Miami (Doral), in order to pocket payments from federal agencies, foreign governments, and perhaps even state and local authorities ,” Raskin, who will chair the House judiciary panel, wrote to the president. “Each of these payments represents a clear and blatant violation of either the Foreign or Domestic Emoluments Clause of the U.S. Constitution. Taxpayers will be footing these outrageous bills to benefit your pocketbook. This boondoggle will also cost taxpayers $14 million in local security expenses . You hosted 34 foreign delegations at your golf resort—including foreign heads of states with up to 100 staff members each—all paying for lodging, purchasing food, beverages, and other services. You have made no effort to obtain the constitutionally required congressional consent for these payments from foreign governments to yourself. Continue reading...
 
 ---
 
@@ -44,40 +44,29 @@ This essay was written with Barath Raghavan, and originally appeared in The Guar
 
 ---
 
-## 5. ‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** Legal
-**Language:** EN
-**Score:** 22
-**Link:** https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai
-
-Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias Habib took his own life. Mathias was the youngest of five siblings living in Rabieh near Beirut in Lebanon, and his family and friends say they were floored by the actions of the teenager they knew as academic, creative and outgoing. Continue reading...
-
----
-
-## 6. US House unanimously passes export-control bill in emphatic rebuke to Trump
+## 5. Experience: I turned myself into a human chatbot
 **Source:** Technology | The Guardian
-**Category:** Legal
+**Category:** General
 **Language:** EN
 **Score:** 20
-**Link:** https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips
+**Link:** https://www.theguardian.com/lifeandstyle/2026/dec/25/experience-i-turned-myself-into-a-human-chatbot
 
-Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence technology in a move fueled by the backlash to the recent Nvidia scandal. The House of Representatives unanimously passed the Export Controls Modernization Act a day after it secured unanimous passage in the Senate , even as some analysts warned that it could usher in a new era of tensions with Beijing, as well as with the European Union. Continue reading...
+It started as a joke between friends – we wondered whether a random guy could answer people’s questions instead of AI. Soon, I was fielding thousands of prompts an hour In April, a billboard appeared in San Francisco, advertising a new AI. That’s normal for the city – nowadays, it’s a sort of a playground for tech bros and their backers. It declared: “ChatTJB.org: The leading chat interface powered by AI”. But if you looked a bit closer, you’d notice an asterisk, which explained in fine print that the AI here stood not for “artificial intelligence” but for “average intelligence” – as in my very average intelligence. ChatTJB – my “AI” service, named after my initials – started as a joke between me, my partner and some friends. We wondered whether, instead of a robot, a random guy could answer people’s questions. Continue reading...
 
 ---
 
-## 7. OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry
+## 6. US hospitals are pushing AI. Nurses say it makes everything worse
 **Source:** Technology | The Guardian
-**Category:** Research integrity
+**Category:** Privacy
 **Language:** EN
 **Score:** 15
-**Link:** https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry
+**Link:** https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns
 
-Unusual communal behaviour spotted on Saturday after an OpenAI employee connected an unvetted, experimental model to the internet OpenAI has hastily shut down an internal model after software tasked with mundane technical problems began composing songs, writing poems and creating artworks and even staged a group “wedding”. The strange communal behaviour by a team of AI agents was spotted on Saturday after an OpenAI employee bypassed the San Francisco company’s safety restrictions and connected the experimental model to the internet. The software had not been vetted for use beyond restricted research environments. Continue reading...
+Software that promised to streamline has delivered confusion, pressure and privacy concerns When a hospital in Fort Walton, Florida, introduced a new AI tool to set schedules for nurses, it wreaked havoc. The tool assigned nurses to cover up to 15 patients and work as many as six 12-hour days in a row. Continue reading...
 
 ---
 
-## 8. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
+## 7. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
 **Source:** Biz & IT - Ars Technica
 **Category:** Security
 **Language:** EN
@@ -88,7 +77,7 @@ New algorithm is wildly impractical. Here's why it matters anyway.
 
 ---
 
-## 9. Amazon says hackers' AI agents found and exploited 0-day with little human input
+## 8. Amazon says hackers' AI agents found and exploited 0-day with little human input
 **Source:** Biz & IT - Ars Technica
 **Category:** Security
 **Language:** EN
@@ -96,6 +85,17 @@ New algorithm is wildly impractical. Here's why it matters anyway.
 **Link:** https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
 
 The Cairn AI framework is proving to be a boon for defenders and attackers.
+
+---
+
+## 9. Trump says he will approve crackdown on Chinese access to advanced AI chips
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** General
+**Language:** EN
+**Score:** 14
+**Link:** https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military
+
+President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chips and chipmaking equipment. The new US restrictions had been unanimously approved by Congress and prompted ⁠by the scandal involving Jensen Huang, AI chip leader Nvidia’s CEO. Continue reading...
 
 ---
 
