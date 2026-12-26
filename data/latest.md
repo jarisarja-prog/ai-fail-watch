@@ -1,4 +1,4 @@
-# AI Fail Watch – 2026-12-25
+# AI Fail Watch – 2026-12-26
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -22,7 +22,18 @@ Tests using several AI models found most provided safe advice when first prompte
 
 ---
 
-## 3. Anthropic’s 222 Cryptography Research Results
+## 3. If AI is so good, why is no one using it? | Eduardo Porter
+**Source:** Technology | The Guardian
+**Category:** Legal
+**Language:** EN
+**Score:** 29
+**Link:** https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy
+
+Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at breakneck speed. Generative AI has been found to boost workers’ completion of legal tasks by somewhere between 50% and 130%, raise productivity in professional writing by 40% to 60%, and improve performance in business consulting by 40%. More recent studies suggest that agentic AI can raise capabilities further, doubling the productivity of workers writing code. AI can perform tasks in a growing range of occupations. Most tasks performed by translators, public relations specialists, animal scientists and even biostatisticians can be performed faster and often better by large language models. Almost 60% of computer and mathematical occupations are exposed. Eduardo Porter is a journalist focused on economics and politics. He writes the newsletter Being There on Substack Continue reading...
+
+---
+
+## 4. Anthropic’s 222 Cryptography Research Results
 **Source:** Schneier on Security
 **Category:** Security
 **Language:** EN
@@ -33,7 +44,7 @@ Without fanfare or explanation, Anthropic created a Github repository with 222 c
 
 ---
 
-## 4. Anthropic’s Offer to Fund Biology Research
+## 5. Anthropic’s Offer to Fund Biology Research
 **Source:** Schneier on Security
 **Category:** Security
 **Language:** EN
@@ -44,7 +55,7 @@ This essay was written with Barath Raghavan, and originally appeared in The Guar
 
 ---
 
-## 5. Experience: I turned myself into a human chatbot
+## 6. Experience: I turned myself into a human chatbot
 **Source:** Technology | The Guardian
 **Category:** General
 **Language:** EN
@@ -55,7 +66,18 @@ It started as a joke between friends – we wondered whether a random guy could 
 
 ---
 
-## 6. US hospitals are pushing AI. Nurses say it makes everything worse
+## 7. ‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death
+**Source:** Technology | The Guardian
+**Category:** Legal
+**Language:** EN
+**Score:** 18
+**Link:** https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai
+
+Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias Habib took his own life. Mathias was the youngest of five siblings living in Rabieh near Beirut in Lebanon, and his family and friends say they were floored by the actions of the teenager they knew as academic, creative and outgoing. Continue reading...
+
+---
+
+## 8. US hospitals are pushing AI. Nurses say it makes everything worse
 **Source:** Technology | The Guardian
 **Category:** Privacy
 **Language:** EN
@@ -66,7 +88,7 @@ Software that promised to streamline has delivered confusion, pressure and priva
 
 ---
 
-## 7. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
+## 9. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
 **Source:** Biz & IT - Ars Technica
 **Category:** Security
 **Language:** EN
@@ -77,7 +99,7 @@ New algorithm is wildly impractical. Here's why it matters anyway.
 
 ---
 
-## 8. Amazon says hackers' AI agents found and exploited 0-day with little human input
+## 10. Amazon says hackers' AI agents found and exploited 0-day with little human input
 **Source:** Biz & IT - Ars Technica
 **Category:** Security
 **Language:** EN
@@ -85,27 +107,5 @@ New algorithm is wildly impractical. Here's why it matters anyway.
 **Link:** https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
 
 The Cairn AI framework is proving to be a boon for defenders and attackers.
-
----
-
-## 9. Trump says he will approve crackdown on Chinese access to advanced AI chips
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** General
-**Language:** EN
-**Score:** 14
-**Link:** https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military
-
-President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chips and chipmaking equipment. The new US restrictions had been unanimously approved by Congress and prompted ⁠by the scandal involving Jensen Huang, AI chip leader Nvidia’s CEO. Continue reading...
-
----
-
-## 10. Cancelled Nvidia orders spark glut in secondhand AI chip market
-**Source:** Technology | The Guardian
-**Category:** Security
-**Language:** EN
-**Score:** 14
-**Link:** https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market
-
-‘Supply shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spy Cancelled orders for computer chips made by Nvidia have led to a glut of secondhand GPUs, or artificial intelligence chips, a product that has become the lifeblood of the AI economy. The admission by the CEO of Nvidia, Jensen Huang, that he had an affair with an alleged Chinese spy resulted in the US’s Bureau of Industry and Security putting new export controls in force , designed to stop Chinese companies from accessing or buying the latest Nvidia chips. Continue reading...
 
 ---
