@@ -1,4 +1,4 @@
-# AI Fail Watch – 2026-12-26
+# AI Fail Watch – 2026-12-27
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -56,7 +56,7 @@ This essay was written with Barath Raghavan, and originally appeared in The Guar
 ---
 
 ## 6. Experience: I turned myself into a human chatbot
-**Source:** Technology | The Guardian
+**Source:** AI (artificial intelligence) | The Guardian
 **Category:** General
 **Language:** EN
 **Score:** 20
@@ -77,7 +77,18 @@ Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI a
 
 ---
 
-## 8. US hospitals are pushing AI. Nurses say it makes everything worse
+## 8. The year the big tech backlash got real
+**Source:** Technology | The Guardian
+**Category:** Legal
+**Language:** EN
+**Score:** 15
+**Link:** https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real
+
+Industry titans, pummeled by lawsuits and an anti-tech midterm election, are scrambling to realign politically as Democrats seem poised to regulate The tech industry began 2026 on a high note. Artificial intelligence products were becoming entrenched in everything from businesses to schools to the federal government. Tech leaders had aligned themselves with the Trump administration and its laissez-faire view on regulation. Plans to carpet the US with trillions of dollars of datacenters were in full swing. “This is the single largest infrastructure buildout in human history. Get involved,” Jensen Huang, Nvidia’s CEO, told the World Economic Forum in January. Continue reading...
+
+---
+
+## 9. US hospitals are pushing AI. Nurses say it makes everything worse
 **Source:** Technology | The Guardian
 **Category:** Privacy
 **Language:** EN
@@ -88,7 +99,7 @@ Software that promised to streamline has delivered confusion, pressure and priva
 
 ---
 
-## 9. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
+## 10. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
 **Source:** Biz & IT - Ars Technica
 **Category:** Security
 **Language:** EN
@@ -96,16 +107,5 @@ Software that promised to streamline has delivered confusion, pressure and priva
 **Link:** https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/
 
 New algorithm is wildly impractical. Here's why it matters anyway.
-
----
-
-## 10. Amazon says hackers' AI agents found and exploited 0-day with little human input
-**Source:** Biz & IT - Ars Technica
-**Category:** Security
-**Language:** EN
-**Score:** 14
-**Link:** https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
-
-The Cairn AI framework is proving to be a boon for defenders and attackers.
 
 ---
