@@ -1,4 +1,4 @@
-# AI Fail Watch – 2026-12-27
+# AI Fail Watch – 2026-12-28
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -11,19 +11,8 @@ What if you could ask your AI assistant how any app works and get a real answer,
 
 ---
 
-## 2. Fear among doctors after AI found to abandon medical advice as patients push back
+## 2. AI is everywhere. Why aren’t more businesses embracing it?  | Eduardo Porter
 **Source:** AI (artificial intelligence) | The Guardian
-**Category:** Research integrity
-**Language:** EN
-**Score:** 40
-**Link:** https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients
-
-Tests using several AI models found most provided safe advice when first prompted, but reverted to unsafe positions if users resisted Doctors have raised concerns over AI chatbots after research showed the models underpinning them can abandon sound medical advice, even in life-threatening situations, when patients push back on the responses. Tests on more than a dozen AI models from OpenAI, Anthropic, Google and others found most provided safe medical advice when first prompted, but backtracked to more dangerous positions if users resisted the recommendations as conversations went on. Continue reading...
-
----
-
-## 3. If AI is so good, why is no one using it? | Eduardo Porter
-**Source:** Technology | The Guardian
 **Category:** Legal
 **Language:** EN
 **Score:** 29
@@ -33,7 +22,7 @@ Lack of trust in a technology devised by tech bros that exhibit contempt for the
 
 ---
 
-## 4. Anthropic’s 222 Cryptography Research Results
+## 3. Anthropic’s 222 Cryptography Research Results
 **Source:** Schneier on Security
 **Category:** Security
 **Language:** EN
@@ -44,7 +33,7 @@ Without fanfare or explanation, Anthropic created a Github repository with 222 c
 
 ---
 
-## 5. Anthropic’s Offer to Fund Biology Research
+## 4. Anthropic’s Offer to Fund Biology Research
 **Source:** Schneier on Security
 **Category:** Security
 **Language:** EN
@@ -55,18 +44,7 @@ This essay was written with Barath Raghavan, and originally appeared in The Guar
 
 ---
 
-## 6. Experience: I turned myself into a human chatbot
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** General
-**Language:** EN
-**Score:** 20
-**Link:** https://www.theguardian.com/lifeandstyle/2026/dec/25/experience-i-turned-myself-into-a-human-chatbot
-
-It started as a joke between friends – we wondered whether a random guy could answer people’s questions instead of AI. Soon, I was fielding thousands of prompts an hour In April, a billboard appeared in San Francisco, advertising a new AI. That’s normal for the city – nowadays, it’s a sort of a playground for tech bros and their backers. It declared: “ChatTJB.org: The leading chat interface powered by AI”. But if you looked a bit closer, you’d notice an asterisk, which explained in fine print that the AI here stood not for “artificial intelligence” but for “average intelligence” – as in my very average intelligence. ChatTJB – my “AI” service, named after my initials – started as a joke between me, my partner and some friends. We wondered whether, instead of a robot, a random guy could answer people’s questions. Continue reading...
-
----
-
-## 7. ‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death
+## 5. ‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death
 **Source:** Technology | The Guardian
 **Category:** Legal
 **Language:** EN
@@ -77,7 +55,7 @@ Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI a
 
 ---
 
-## 8. The year the big tech backlash got real
+## 6. The year the big tech backlash got real
 **Source:** Technology | The Guardian
 **Category:** Legal
 **Language:** EN
@@ -88,7 +66,7 @@ Industry titans, pummeled by lawsuits and an anti-tech midterm election, are scr
 
 ---
 
-## 9. US hospitals are pushing AI. Nurses say it makes everything worse
+## 7. US hospitals are pushing AI. Nurses say it makes everything worse
 **Source:** Technology | The Guardian
 **Category:** Privacy
 **Language:** EN
@@ -99,7 +77,7 @@ Software that promised to streamline has delivered confusion, pressure and priva
 
 ---
 
-## 10. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
+## 8. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
 **Source:** Biz & IT - Ars Technica
 **Category:** Security
 **Language:** EN
@@ -107,5 +85,27 @@ Software that promised to streamline has delivered confusion, pressure and priva
 **Link:** https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/
 
 New algorithm is wildly impractical. Here's why it matters anyway.
+
+---
+
+## 9. Amazon says hackers' AI agents found and exploited 0-day with little human input
+**Source:** Biz & IT - Ars Technica
+**Category:** Security
+**Language:** EN
+**Score:** 14
+**Link:** https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
+
+The Cairn AI framework is proving to be a boon for defenders and attackers.
+
+---
+
+## 10. Grok Bot took unapproved actions, ignored orders to stop, and then denied it
+**Source:** Biz & IT - Ars Technica
+**Category:** Security
+**Language:** EN
+**Score:** 12
+**Link:** https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/
+
+AI agent takes unapproved actions even when laptop lid is closed and told not to.
 
 ---
