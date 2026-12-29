@@ -1,4 +1,4 @@
-# AI Fail Watch – 2026-12-28
+# AI Fail Watch – 2026-12-29
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -56,7 +56,7 @@ Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI a
 ---
 
 ## 6. The year the big tech backlash got real
-**Source:** Technology | The Guardian
+**Source:** AI (artificial intelligence) | The Guardian
 **Category:** Legal
 **Language:** EN
 **Score:** 15
@@ -99,13 +99,13 @@ The Cairn AI framework is proving to be a boon for defenders and attackers.
 
 ---
 
-## 10. Grok Bot took unapproved actions, ignored orders to stop, and then denied it
-**Source:** Biz & IT - Ars Technica
-**Category:** Security
+## 10. Misinformation quickly circulates online in hours after US attack on Cuba
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** Hallucination
 **Language:** EN
-**Score:** 12
-**Link:** https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/
+**Score:** 14
+**Link:** https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba
 
-AI agent takes unapproved actions even when laptop lid is closed and told not to.
+Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes Misinformation quickly circulated online in the hours after the US launched a military strike on Cuba on Monday. Social media users shared AI-generated videos and misattributed footage that included fake fiery explosions of the attack and of Cubans celebrating in Havana waving flags and wearing identical white T-shirts that said “Libertad”. “Thank you [Donald Trump] and [Marco Rubio] for doing what many before you talked about but never had the courage to do,” one user named Hank posted on X with an AI video of purported celebrations in Cuba. “The only ones not happy are Communist Democrats in Washington, DC!” Continue reading...
 
 ---
