@@ -1,4 +1,4 @@
-# AI Fail Watch – 2026-12-29
+# AI Fail Watch – 2026-12-30
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -12,7 +12,7 @@ What if you could ask your AI assistant how any app works and get a real answer,
 ---
 
 ## 2. AI is everywhere. Why aren’t more businesses embracing it?  | Eduardo Porter
-**Source:** AI (artificial intelligence) | The Guardian
+**Source:** Technology | The Guardian
 **Category:** Legal
 **Language:** EN
 **Score:** 29
@@ -22,7 +22,18 @@ Lack of trust in a technology devised by tech bros that exhibit contempt for the
 
 ---
 
-## 3. Anthropic’s 222 Cryptography Research Results
+## 3. Anthropic turns off cybersecurity test after AI scanned users’ desktops
+**Source:** Technology | The Guardian
+**Category:** Security
+**Language:** EN
+**Score:** 28
+**Link:** https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan
+
+Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud-prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated this week. The tool, called Umber Finch, had caused controversy on social media after independent researchers found it was quietly collecting information from some Claude accounts. Anthropic also disclosed that it was deleting the data accumulated as a result of the test and that the tool ran on fewer than 10% of Free, Pro, Max and Ultra accounts. The company stated it did not run the test on team or enterprise accounts, which are more commonly associated with businesses and sensitive data. Continue reading...
+
+---
+
+## 4. Anthropic’s 222 Cryptography Research Results
 **Source:** Schneier on Security
 **Category:** Security
 **Language:** EN
@@ -33,7 +44,7 @@ Without fanfare or explanation, Anthropic created a Github repository with 222 c
 
 ---
 
-## 4. Anthropic’s Offer to Fund Biology Research
+## 5. Anthropic’s Offer to Fund Biology Research
 **Source:** Schneier on Security
 **Category:** Security
 **Language:** EN
@@ -44,7 +55,7 @@ This essay was written with Barath Raghavan, and originally appeared in The Guar
 
 ---
 
-## 5. ‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death
+## 6. ‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death
 **Source:** Technology | The Guardian
 **Category:** Legal
 **Language:** EN
@@ -55,18 +66,29 @@ Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI a
 
 ---
 
-## 6. The year the big tech backlash got real
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** Legal
+## 7. The year AI hacked it all
+**Source:** The Verge
+**Category:** Security
 **Language:** EN
-**Score:** 15
-**Link:** https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real
+**Score:** 18
+**Link:** https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic
 
-Industry titans, pummeled by lawsuits and an anti-tech midterm election, are scrambling to realign politically as Democrats seem poised to regulate The tech industry began 2026 on a high note. Artificial intelligence products were becoming entrenched in everything from businesses to schools to the federal government. Tech leaders had aligned themselves with the Trump administration and its laissez-faire view on regulation. Plans to carpet the US with trillions of dollars of datacenters were in full swing. “This is the single largest infrastructure buildout in human history. Get involved,” Jensen Huang, Nvidia’s CEO, told the World Economic Forum in January. Continue reading...
+2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]
 
 ---
 
-## 7. US hospitals are pushing AI. Nurses say it makes everything worse
+## 8. Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** General
+**Language:** EN
+**Score:** 15
+**Link:** https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei
+
+Hearing comes as Democrats prepare to regulate artificial intelligence amid mounting concerns over its risks Five of the world’s most prominent technology executives, including Elon Musk , Mark Zuckerberg and Sam Altman , will testify before US lawmakers in February as Democrats prepare an ambitious push to regulate artificial intelligence . The incoming House energy and commerce committee chair, Frank Pallone, announced on Tuesday that the 9 February hearing would bring together leaders of companies at the forefront of AI development. Continue reading...
+
+---
+
+## 9. US hospitals are pushing AI. Nurses say it makes everything worse
 **Source:** Technology | The Guardian
 **Category:** Privacy
 **Language:** EN
@@ -77,35 +99,13 @@ Software that promised to streamline has delivered confusion, pressure and priva
 
 ---
 
-## 8. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
-**Source:** Biz & IT - Ars Technica
+## 10. Google’s Gemini AI code breach is being investigated by the FBI
+**Source:** The Verge
 **Category:** Security
 **Language:** EN
-**Score:** 14
-**Link:** https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/
+**Score:** 15
+**Link:** https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi
 
-New algorithm is wildly impractical. Here's why it matters anyway.
-
----
-
-## 9. Amazon says hackers' AI agents found and exploited 0-day with little human input
-**Source:** Biz & IT - Ars Technica
-**Category:** Security
-**Language:** EN
-**Score:** 14
-**Link:** https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
-
-The Cairn AI framework is proving to be a boon for defenders and attackers.
-
----
-
-## 10. Misinformation quickly circulates online in hours after US attack on Cuba
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** Hallucination
-**Language:** EN
-**Score:** 14
-**Link:** https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba
-
-Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes Misinformation quickly circulated online in the hours after the US launched a military strike on Cuba on Monday. Social media users shared AI-generated videos and misattributed footage that included fake fiery explosions of the attack and of Cubans celebrating in Havana waving flags and wearing identical white T-shirts that said “Libertad”. “Thank you [Donald Trump] and [Marco Rubio] for doing what many before you talked about but never had the courage to do,” one user named Hank posted on X with an AI video of purported celebrations in Cuba. “The only ones not happy are Communist Democrats in Washington, DC!” Continue reading...
+The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing "a person familiar with the matter," the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]
 
 ---
