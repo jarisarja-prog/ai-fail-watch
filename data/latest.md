@@ -1,4 +1,4 @@
-# AI Fail Watch – 2026-12-30
+# AI Fail Watch – 2026-12-31
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -55,18 +55,7 @@ This essay was written with Barath Raghavan, and originally appeared in The Guar
 
 ---
 
-## 6. ‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death
-**Source:** Technology | The Guardian
-**Category:** Legal
-**Language:** EN
-**Score:** 18
-**Link:** https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai
-
-Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias Habib took his own life. Mathias was the youngest of five siblings living in Rabieh near Beirut in Lebanon, and his family and friends say they were floored by the actions of the teenager they knew as academic, creative and outgoing. Continue reading...
-
----
-
-## 7. The year AI hacked it all
+## 6. The year AI hacked it all
 **Source:** The Verge
 **Category:** Security
 **Language:** EN
@@ -77,29 +66,18 @@ Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI a
 
 ---
 
-## 8. Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI
-**Source:** AI (artificial intelligence) | The Guardian
-**Category:** General
-**Language:** EN
-**Score:** 15
-**Link:** https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei
-
-Hearing comes as Democrats prepare to regulate artificial intelligence amid mounting concerns over its risks Five of the world’s most prominent technology executives, including Elon Musk , Mark Zuckerberg and Sam Altman , will testify before US lawmakers in February as Democrats prepare an ambitious push to regulate artificial intelligence . The incoming House energy and commerce committee chair, Frank Pallone, announced on Tuesday that the 9 February hearing would bring together leaders of companies at the forefront of AI development. Continue reading...
-
----
-
-## 9. US hospitals are pushing AI. Nurses say it makes everything worse
+## 7. The year the big tech backlash got real
 **Source:** Technology | The Guardian
-**Category:** Privacy
+**Category:** Legal
 **Language:** EN
 **Score:** 15
-**Link:** https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns
+**Link:** https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real
 
-Software that promised to streamline has delivered confusion, pressure and privacy concerns When a hospital in Fort Walton, Florida, introduced a new AI tool to set schedules for nurses, it wreaked havoc. The tool assigned nurses to cover up to 15 patients and work as many as six 12-hour days in a row. Continue reading...
+Industry titans, pummeled by lawsuits and an anti-tech midterm election, are scrambling to realign politically as Democrats seem poised to regulate The tech industry began 2026 on a high note. Artificial intelligence products were becoming entrenched in everything from businesses to schools to the federal government. Tech leaders had aligned themselves with the Trump administration and its laissez-faire view on regulation. Plans to carpet the US with trillions of dollars of datacenters were in full swing. “This is the single largest infrastructure buildout in human history. Get involved,” Jensen Huang, Nvidia’s CEO, told the World Economic Forum in January. Continue reading...
 
 ---
 
-## 10. Google’s Gemini AI code breach is being investigated by the FBI
+## 8. Google’s Gemini AI code breach is being investigated by the FBI
 **Source:** The Verge
 **Category:** Security
 **Language:** EN
@@ -107,5 +85,27 @@ Software that promised to streamline has delivered confusion, pressure and priva
 **Link:** https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi
 
 The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing "a person familiar with the matter," the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]
+
+---
+
+## 9. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
+**Source:** Biz & IT - Ars Technica
+**Category:** Security
+**Language:** EN
+**Score:** 14
+**Link:** https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/
+
+New algorithm is wildly impractical. Here's why it matters anyway.
+
+---
+
+## 10. Amazon says hackers' AI agents found and exploited 0-day with little human input
+**Source:** Biz & IT - Ars Technica
+**Category:** Security
+**Language:** EN
+**Score:** 14
+**Link:** https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
+
+The Cairn AI framework is proving to be a boon for defenders and attackers.
 
 ---
