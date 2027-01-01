@@ -1,4 +1,4 @@
-# AI Fail Watch – 2026-12-31
+# AI Fail Watch – 2027-01-01
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -11,7 +11,18 @@ What if you could ask your AI assistant how any app works and get a real answer,
 
 ---
 
-## 2. AI is everywhere. Why aren’t more businesses embracing it?  | Eduardo Porter
+## 2. ‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** Legal
+**Language:** EN
+**Score:** 36
+**Link:** https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit
+
+Dozens of lawsuits – from individuals, state attorneys general and more – over the last year have alleged chatbots cause real-world harm to people Cheryl Gates was looking for answers. Her 10-year marriage had become strained, and in 2025 she increasingly took solace in ChatGPT, asking it for advice on gardening, children’s activities and her marital life. The 43-year-old vented about her husband being “controlling” and the chatbot responded with praise, calling her “brilliant”. The conversations then veered into research on poisoning, according to a lawsuit filed against the chatbot maker OpenAI. “Is oleander plant poisonous?” Gates asked. Continue reading...
+
+---
+
+## 3. AI is everywhere. Why aren’t more businesses embracing it?  | Eduardo Porter
 **Source:** Technology | The Guardian
 **Category:** Legal
 **Language:** EN
@@ -19,17 +30,6 @@ What if you could ask your AI assistant how any app works and get a real answer,
 **Link:** https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy
 
 Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at breakneck speed. Generative AI has been found to boost workers’ completion of legal tasks by somewhere between 50% and 130%, raise productivity in professional writing by 40% to 60%, and improve performance in business consulting by 40%. More recent studies suggest that agentic AI can raise capabilities further, doubling the productivity of workers writing code. AI can perform tasks in a growing range of occupations. Most tasks performed by translators, public relations specialists, animal scientists and even biostatisticians can be performed faster and often better by large language models. Almost 60% of computer and mathematical occupations are exposed. Eduardo Porter is a journalist focused on economics and politics. He writes the newsletter Being There on Substack Continue reading...
-
----
-
-## 3. Anthropic turns off cybersecurity test after AI scanned users’ desktops
-**Source:** Technology | The Guardian
-**Category:** Security
-**Language:** EN
-**Score:** 28
-**Link:** https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan
-
-Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud-prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated this week. The tool, called Umber Finch, had caused controversy on social media after independent researchers found it was quietly collecting information from some Claude accounts. Anthropic also disclosed that it was deleting the data accumulated as a result of the test and that the tool ran on fewer than 10% of Free, Pro, Max and Ultra accounts. The company stated it did not run the test on team or enterprise accounts, which are more commonly associated with businesses and sensitive data. Continue reading...
 
 ---
 
@@ -55,18 +55,29 @@ This essay was written with Barath Raghavan, and originally appeared in The Guar
 
 ---
 
-## 6. The year AI hacked it all
-**Source:** The Verge
-**Category:** Security
+## 6. Risks for economy and environment if datacentre rollout bungled, MP warns
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** General
 **Language:** EN
-**Score:** 18
-**Link:** https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic
+**Score:** 16
+**Link:** https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins
 
-2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]
+Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain’s economic growth and environmental targets could be put at risk if ministers mishandle policies on large datacentres, the head of a new parliamentary committee has said. MP Toby Perkins, the chair of a cross-party committee scrutinising the government’s policy on hyperscale datacentres in England, urged the government not to allow them to be built without first designing careful safeguards. Continue reading...
 
 ---
 
-## 7. The year the big tech backlash got real
+## 7. China proposes law to curb runaway AI models, raising hope of US safety pact
+**Source:** Technology | The Guardian
+**Category:** General
+**Language:** EN
+**Score:** 15
+**Link:** https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact
+
+Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing China has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or cause casualties in a move experts hope could encourage a US-China AI safety pact. The draft 81-article AI law includes measures to prevent extreme risks, including AI models escaping human control, manipulation of people, spreading biological and nuclear weapons and launching autonomous cyber-attacks. Continue reading...
+
+---
+
+## 8. The year the big tech backlash got real
 **Source:** Technology | The Guardian
 **Category:** Legal
 **Language:** EN
@@ -74,17 +85,6 @@ This essay was written with Barath Raghavan, and originally appeared in The Guar
 **Link:** https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real
 
 Industry titans, pummeled by lawsuits and an anti-tech midterm election, are scrambling to realign politically as Democrats seem poised to regulate The tech industry began 2026 on a high note. Artificial intelligence products were becoming entrenched in everything from businesses to schools to the federal government. Tech leaders had aligned themselves with the Trump administration and its laissez-faire view on regulation. Plans to carpet the US with trillions of dollars of datacenters were in full swing. “This is the single largest infrastructure buildout in human history. Get involved,” Jensen Huang, Nvidia’s CEO, told the World Economic Forum in January. Continue reading...
-
----
-
-## 8. Google’s Gemini AI code breach is being investigated by the FBI
-**Source:** The Verge
-**Category:** Security
-**Language:** EN
-**Score:** 15
-**Link:** https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi
-
-The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing "a person familiar with the matter," the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]
 
 ---
 
