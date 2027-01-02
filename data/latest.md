@@ -1,4 +1,4 @@
-# AI Fail Watch – 2027-01-01
+# AI Fail Watch – 2027-01-02
 
 ## 1. REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)
 **Source:** Crunch Hype
@@ -12,10 +12,10 @@ What if you could ask your AI assistant how any app works and get a real answer,
 ---
 
 ## 2. ‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026
-**Source:** AI (artificial intelligence) | The Guardian
+**Source:** Technology | The Guardian
 **Category:** Legal
 **Language:** EN
-**Score:** 36
+**Score:** 32
 **Link:** https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit
 
 Dozens of lawsuits – from individuals, state attorneys general and more – over the last year have alleged chatbots cause real-world harm to people Cheryl Gates was looking for answers. Her 10-year marriage had become strained, and in 2025 she increasingly took solace in ChatGPT, asking it for advice on gardening, children’s activities and her marital life. The 43-year-old vented about her husband being “controlling” and the chatbot responded with praise, calling her “brilliant”. The conversations then veered into research on poisoning, according to a lawsuit filed against the chatbot maker OpenAI. “Is oleander plant poisonous?” Gates asked. Continue reading...
@@ -55,7 +55,29 @@ This essay was written with Barath Raghavan, and originally appeared in The Guar
 
 ---
 
-## 6. Risks for economy and environment if datacentre rollout bungled, MP warns
+## 6. The human touch: AI backlash fuels trend for hand-crafted ‘love-worn’ look
+**Source:** AI (artificial intelligence) | The Guardian
+**Category:** Hallucination
+**Language:** EN
+**Score:** 19
+**Link:** https://www.theguardian.com/fashion/2027/jan/03/ai-backlash-fashion-trend-human
+
+Clothing that looks human-made and worn by an actual person will be increasingly desirable this year If your new year resolutions included ironing or finally taking that pile of washing to the dry cleaner, you may want to rethink them. For 2027, clothes that look lived in rather than pristine are gearing up to be one of fashion’s biggest trends. From creases and stained cuffs to scuffed leathers and ripped hems, this year clothing comes with a sense of unvarnished realness. The trend is being fuelled by a wider backlash to AI. In an era of deepfakes, clothing that looks human-made and worn by an actual person is becoming increasingly desirable. Continue reading...
+
+---
+
+## 7. Anthropic says it ‘unintentionally’ sent chat and location data to a third party
+**Source:** The Verge
+**Category:** General
+**Language:** EN
+**Score:** 17
+**Link:** https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift
+
+Anthropic said it "unintentionally" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that "Sift doesn't need all this data, and we shouldn't have sent it," as reported earlier by Axios and Business Insider. Sift's website says it […]
+
+---
+
+## 8. Risks for economy and environment if datacentre rollout bungled, MP warns
 **Source:** AI (artificial intelligence) | The Guardian
 **Category:** General
 **Language:** EN
@@ -66,7 +88,7 @@ Exclusive: Toby Perkins says stakes high for growth and green transition as mini
 
 ---
 
-## 7. China proposes law to curb runaway AI models, raising hope of US safety pact
+## 9. China proposes law to curb runaway AI models, raising hope of US safety pact
 **Source:** Technology | The Guardian
 **Category:** General
 **Language:** EN
@@ -77,7 +99,7 @@ Draft legislation would give Beijing powers to shut down AI systems, but stops s
 
 ---
 
-## 8. The year the big tech backlash got real
+## 10. The year the big tech backlash got real
 **Source:** Technology | The Guardian
 **Category:** Legal
 **Language:** EN
@@ -85,27 +107,5 @@ Draft legislation would give Beijing powers to shut down AI systems, but stops s
 **Link:** https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real
 
 Industry titans, pummeled by lawsuits and an anti-tech midterm election, are scrambling to realign politically as Democrats seem poised to regulate The tech industry began 2026 on a high note. Artificial intelligence products were becoming entrenched in everything from businesses to schools to the federal government. Tech leaders had aligned themselves with the Trump administration and its laissez-faire view on regulation. Plans to carpet the US with trillions of dollars of datacenters were in full swing. “This is the single largest infrastructure buildout in human history. Get involved,” Jensen Huang, Nvidia’s CEO, told the World Economic Forum in January. Continue reading...
-
----
-
-## 9. Forget the hyperbole. Here's what Anthropic's encryption paper really means.
-**Source:** Biz & IT - Ars Technica
-**Category:** Security
-**Language:** EN
-**Score:** 14
-**Link:** https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/
-
-New algorithm is wildly impractical. Here's why it matters anyway.
-
----
-
-## 10. Amazon says hackers' AI agents found and exploited 0-day with little human input
-**Source:** Biz & IT - Ars Technica
-**Category:** Security
-**Language:** EN
-**Score:** 14
-**Link:** https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
-
-The Cairn AI framework is proving to be a boon for defenders and attackers.
 
 ---
